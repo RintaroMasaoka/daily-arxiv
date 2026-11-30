@@ -1,27 +1,27 @@
-- *Identifying Renormalization Group Interfaces of Massless WZW Flows $\widehat{\mathfrak{su}}(2)_k \to \widehat{\mathfrak{su}}(2)_1$*
-Yuma Furuta, Yuya Kusuki, Toshiki Onagi, Yin Tang
-https://arxiv.org/abs/2611.33354
+- *Universal rotational invariance of two-point functions in cubic lattice models: Ising, Potts and $O(N)$*
+Zhongpu Qiu
+https://arxiv.org/abs/2611.35889
 
-- *Monotonic probes of asymmetry and robustness of the quantum Mpemba effect*
-Riccardo Travaglino, Michele Mazzoni, Pasquale Calabrese
-https://arxiv.org/abs/2611.34853
+- *Fermionic anomalies in 1+1 dimensions from a categorical point of view*
+Kotaro Kawasumi, Yuji Tachikawa
+https://arxiv.org/abs/2611.35862
 
-- *Chiral Domain-Wall Modes in Topological Adaptive Quantum Dynamics*
-Asadullah Bhuiyan, Haining Pan, Chao-Ming Jian
-https://arxiv.org/abs/2611.33328
+- *Non-abelian lattice chiral symmetry from continuous anyon chains*
+Christian Copetti
+https://arxiv.org/abs/2611.36666
 
-- *Theory of Anomalous Diffusion and Superdiffusion in Integrable Spin Chains*
-Jitendra Kethepalli, Andrew Urilyon, Jacopo De Nardis
-https://arxiv.org/abs/2611.33274
+- *Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band*
+Boran Zhou, Ya-Hui Zhang
+https://arxiv.org/abs/2611.37958
 
-- *Vacuum correlation measures as CFT partition functions*
-Hewei Frederic Jia
-https://arxiv.org/abs/2611.34922
+- *Chern Insulators as Fixed Points of Entanglement Renormalization*
+Hing Nin Chan, Wenqing Xie, Sing Lam Wong, Hoi Chun Po
+https://arxiv.org/abs/2611.37788
 
-- *Controlling truncation errors in loop tensor network renormalization*
-Rikuto Fushio, Kokin Cho, Yuta Yamamoto, Akira Otsuki, Masahito Yamazaki
-https://arxiv.org/abs/2611.33807
+- *Fractionalized XY$^*$ criticality in bilayers with opposite magnetic flux*
+Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu
+https://arxiv.org/abs/2611.36504
 
-- *Fractional Chern Insulator in a Finite-Range One-Band Model*
-Tong Liu, Hoi Chun Po
-https://arxiv.org/abs/2611.34255
+- *Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley $Z_N$ spin chain*
+Xu Feng, Shu Chen
+https://arxiv.org/abs/2611.37401
