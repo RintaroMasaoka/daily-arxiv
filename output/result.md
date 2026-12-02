@@ -1,27 +1,27 @@
-- *Universal rotational invariance of two-point functions in cubic lattice models: Ising, Potts and $O(N)$*
-Zhongpu Qiu
-https://arxiv.org/abs/2611.35889
+- *Topological phases and extendible states*
+Isaac H. Kim, Alexei Kitaev, Daniel Ranard
+https://arxiv.org/abs/2611.39255
 
-- *Fermionic anomalies in 1+1 dimensions from a categorical point of view*
-Kotaro Kawasumi, Yuji Tachikawa
-https://arxiv.org/abs/2611.35862
+- *(2+1)-Dimensional Phases With a Unique Vacuum and Generalized Fiber 2-Functors*
+Jamie J. Pearson, Apoorv Tiwari, Hao Xu
+https://arxiv.org/abs/2611.39985
 
-- *Non-abelian lattice chiral symmetry from continuous anyon chains*
-Christian Copetti
-https://arxiv.org/abs/2611.36666
+- *4D Topological Quantum Field Theory, part II: TQFTs from (Fusion) 2-Categories, their Membrane-Net Interpretation, and Higher Kirby Colors*
+Lily Reisch
+https://arxiv.org/abs/2611.40164
 
-- *Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band*
-Boran Zhou, Ya-Hui Zhang
-https://arxiv.org/abs/2611.37958
+- *Peak of fidelity susceptibility is controlled by stiffness of perturbation*
+Jakub Pawłowski, Lev Vidmar, Marcin Mierzejewski, Patrycja Łydżba
+https://arxiv.org/abs/2611.41160
 
-- *Chern Insulators as Fixed Points of Entanglement Renormalization*
-Hing Nin Chan, Wenqing Xie, Sing Lam Wong, Hoi Chun Po
-https://arxiv.org/abs/2611.37788
+- *Inequivalent Hilbert space fragmentations from locally similar Hamiltonians*
+Somnath Maity, Pramod Padmanabhan, Vladimir Korepin
+https://arxiv.org/abs/2611.39620
 
-- *Fractionalized XY$^*$ criticality in bilayers with opposite magnetic flux*
-Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu
-https://arxiv.org/abs/2611.36504
+- *Bootstrapping mixed correlators in the 3d $\mathrm{O}(N)$ normal boundary universality class*
+Wenliang Li, Yuheng Yao
+https://arxiv.org/abs/2611.41217
 
-- *Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley $Z_N$ spin chain*
-Xu Feng, Shu Chen
-https://arxiv.org/abs/2611.37401
+- *Surface criticality in the low-energy entanglement spectrum of the (2+1)D transverse-field Ising model*
+Jiwen Chen, Zhe Wang, Zheng Yan, Bin-Bin Mao
+https://arxiv.org/abs/2611.41113
