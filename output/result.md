@@ -1,27 +1,27 @@
-- *Spectral gap, stability, and $\mathbb{Z}_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models*
-Yuanda Xu
-https://arxiv.org/abs/2612.02204
+- *Fractionalized Excitations in Gapless Topological Phases*
+Francisco Divi, Dominic V. Else
+https://arxiv.org/abs/2612.02586
 
-- *Irreversibility of Learning: Monotonicity Theorems for Universal Quantities under Measurement-Induced RG flow*
-Rushikesh A. Patil, Andreas W. W. Ludwig
-https://arxiv.org/abs/2612.00162
+- *Mixed-State and Gapless Topological Phases: a Unified Framework*
+Rui Wen, Alison Warman, Francisco Divi, Dominic V. Else, Sakura Schafer-Nameki
+https://arxiv.org/abs/2612.02573
 
-- *On the Structure of Translation-Invariant, Linear Constraint Models in Two Dimensions*
-Domagoj Perković, Benedikt Placke
-https://arxiv.org/abs/2612.00406
+- *Nontriviality proof of the three-fermion QCA in 3d*
+Jeffrey Kwan, David M. Long, Jeongwan Haah
+https://arxiv.org/abs/2612.04519
 
-- *A Mixed-state Topological Invariant*
-Timothy H. Hsieh, Isaac H. Kim, Shengqi Sang, Zijian Song
-https://arxiv.org/abs/2612.00971
+- *Quantum Geometric Bounds in Topological Matter from Calibrated Geometry*
+Giandomenico Palumbo
+https://arxiv.org/abs/2612.06307
 
-- *A positive metric for two-dimensional boundaries and defects*
-Kristan Jensen
-https://arxiv.org/abs/2612.00938
+- *Stabilizer tensor networks: advantages and limitations*
+Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu
+https://arxiv.org/abs/2612.05603
 
-- *Integrable Halperin fractional quantum Hall edges beyond free theory*
-Zihan Zhou, Chen Bai, Yuqi Li, Biao Lian, Xiao Wang
-https://arxiv.org/abs/2612.02398
+- *Dipole Constraints on Dynamical Locality in Stark Fermion Chains*
+Cheng Shang, Donghoon Kim, Tomotaka Kuwahara
+https://arxiv.org/abs/2612.05813
 
-- *Hydrodynamics of measurement records*
-Sreemayee Aditya, Karim Chahine, Michael Buchhold
-https://arxiv.org/abs/2612.00186
+- *Monodromy defects, anomalies, and spontaneous symmetry breaking*
+Philip Boyle Smith, Marco Caramanti, Gabriel Cuomo, Michele Tortora, Yifan Wang
+https://arxiv.org/abs/2612.04305
