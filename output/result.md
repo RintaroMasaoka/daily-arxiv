@@ -1,27 +1,27 @@
-- *Fractionalized Excitations in Gapless Topological Phases*
-Francisco Divi, Dominic V. Else
-https://arxiv.org/abs/2612.02586
+- *Elliptic Integrable Models from Fusion Categories*
+Yuan Miao, Yanming Su, Masahito Yamazaki, Xingyang Yu, Yi Zhang
+https://arxiv.org/abs/2612.07029
 
-- *Mixed-State and Gapless Topological Phases: a Unified Framework*
-Rui Wen, Alison Warman, Francisco Divi, Dominic V. Else, Sakura Schafer-Nameki
-https://arxiv.org/abs/2612.02573
+- *Quantum geometry from non-Hermitian gauge fields: A Středa-type relation for the quantum metric*
+Nathan Goldman, Baptiste Bermond
+https://arxiv.org/abs/2612.07854
 
-- *Nontriviality proof of the three-fermion QCA in 3d*
-Jeffrey Kwan, David M. Long, Jeongwan Haah
-https://arxiv.org/abs/2612.04519
+- *Algebraic Gapped Phases: from Modules to Coideals*
+Shadi Ali Ahmad, Marc S. Klinger
+https://arxiv.org/abs/2612.06409
 
-- *Quantum Geometric Bounds in Topological Matter from Calibrated Geometry*
-Giandomenico Palumbo
-https://arxiv.org/abs/2612.06307
+- *Triangular lattice critical points from categorical data*
+Rui Peng, Zhijun Yin, Ling-Yan Hung, Anran Jin, Kaixin Ji
+https://arxiv.org/abs/2612.07099
 
-- *Stabilizer tensor networks: advantages and limitations*
-Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu
-https://arxiv.org/abs/2612.05603
+- *Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions*
+Matthew Blakeney, Chong Wang, Yunchao Zhang
+https://arxiv.org/abs/2612.06416
 
-- *Dipole Constraints on Dynamical Locality in Stark Fermion Chains*
-Cheng Shang, Donghoon Kim, Tomotaka Kuwahara
-https://arxiv.org/abs/2612.05813
+- *Non-Hermitian phase transition and critical phenomena in the $\mathbb{Z}_N$ chain*
+Dongchang Liu, Murray Batchelor
+https://arxiv.org/abs/2612.07636
 
-- *Monodromy defects, anomalies, and spontaneous symmetry breaking*
-Philip Boyle Smith, Marco Caramanti, Gabriel Cuomo, Michele Tortora, Yifan Wang
-https://arxiv.org/abs/2612.04305
+- *Learning the real-space renormalisation group via the flow-improved Jarzynski equality*
+Elia Cellini, Gurtej Kanwar, Satria Widyanto
+https://arxiv.org/abs/2612.06428
