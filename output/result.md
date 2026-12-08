@@ -1,27 +1,27 @@
-- *Elliptic Integrable Models from Fusion Categories*
-Yuan Miao, Yanming Su, Masahito Yamazaki, Xingyang Yu, Yi Zhang
-https://arxiv.org/abs/2612.07029
+- *Coherent and incoherent deformations of non-Abelian quantum doubles and fracton codes: spectral gaps, off-RK stability, and $n=1$ mixed-state transitions*
+Yuanda Xu
+https://arxiv.org/abs/2612.10362
 
-- *Quantum geometry from non-Hermitian gauge fields: A Středa-type relation for the quantum metric*
-Nathan Goldman, Baptiste Bermond
-https://arxiv.org/abs/2612.07854
+- *Polynomial and almost-linear light cones in lattice $φ^4$ systems*
+Cheng Shang, Donghoon Kim, Tomotaka Kuwahara
+https://arxiv.org/abs/2612.09592
 
-- *Algebraic Gapped Phases: from Modules to Coideals*
-Shadi Ali Ahmad, Marc S. Klinger
-https://arxiv.org/abs/2612.06409
+- *Onsager ladders, taste-splitting mass and domain wall in Hamiltonian staggered fermions*
+Tatsuhiro Misumi, Tetsuya Onogi, Tatsuya Yamaoka
+https://arxiv.org/abs/2612.10180
 
-- *Triangular lattice critical points from categorical data*
-Rui Peng, Zhijun Yin, Ling-Yan Hung, Anran Jin, Kaixin Ji
-https://arxiv.org/abs/2612.07099
+- *Sequential circuits for topological defect line junctions*
+Kane Fanning, Fei Yan, Aditi Mitra
+https://arxiv.org/abs/2612.09797
 
-- *Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions*
-Matthew Blakeney, Chong Wang, Yunchao Zhang
-https://arxiv.org/abs/2612.06416
+- *Building the Maldacena-Ludwig Wall by Condensing Twist Fields*
+Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda
+https://arxiv.org/abs/2612.11524
 
-- *Non-Hermitian phase transition and critical phenomena in the $\mathbb{Z}_N$ chain*
-Dongchang Liu, Murray Batchelor
-https://arxiv.org/abs/2612.07636
+- *Loop-Trace Estimators for Multipoint Space-Time Correlations in Quantum Monte Carlo*
+Jiarui Zhao
+https://arxiv.org/abs/2612.10392
 
-- *Learning the real-space renormalisation group via the flow-improved Jarzynski equality*
-Elia Cellini, Gurtej Kanwar, Satria Widyanto
-https://arxiv.org/abs/2612.06428
+- *Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions*
+Kaiyucan Cao, Jian Wang
+https://arxiv.org/abs/2612.09455
