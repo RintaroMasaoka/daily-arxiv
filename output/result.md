@@ -1,27 +1,27 @@
-- *Coherent and incoherent deformations of non-Abelian quantum doubles and fracton codes: spectral gaps, off-RK stability, and $n=1$ mixed-state transitions*
-Yuanda Xu
-https://arxiv.org/abs/2612.10362
+- *Critical States with Chiral Entanglement Spectra from Local Constraints*
+Hyun-Yong Lee, Naoki Kawashima
+https://arxiv.org/abs/2612.11998
 
-- *Polynomial and almost-linear light cones in lattice $φ^4$ systems*
-Cheng Shang, Donghoon Kim, Tomotaka Kuwahara
-https://arxiv.org/abs/2612.09592
+- *Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects*
+Bokai Liang, Hong Yao
+https://arxiv.org/abs/2612.12659
 
-- *Onsager ladders, taste-splitting mass and domain wall in Hamiltonian staggered fermions*
-Tatsuhiro Misumi, Tetsuya Onogi, Tatsuya Yamaoka
-https://arxiv.org/abs/2612.10180
+- *Invertible phases of 1D parafermions via equivariant graded central simple algebras and their Brauer group*
+Thomas Quella, Brae Vaughan-Hankinson
+https://arxiv.org/abs/2612.13106
 
-- *Sequential circuits for topological defect line junctions*
-Kane Fanning, Fei Yan, Aditi Mitra
-https://arxiv.org/abs/2612.09797
+- *Full conformal field theory of two-dimensional critical loop models*
+Gefei Cai, Jesper Lykke Jacobsen, Shengzhi Jin, Paul Roux, Hubert Saleur, Xin Sun, Baojun Wu, Zijie Zhuang
+https://arxiv.org/abs/2612.13145
 
-- *Building the Maldacena-Ludwig Wall by Condensing Twist Fields*
-Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda
-https://arxiv.org/abs/2612.11524
+- *Linear interpolation of many-body quantum states needs a long-range quantum channel*
+Ryohei Kobayashi, Zhi Li, Beni Yoshida
+https://arxiv.org/abs/2612.11887
 
-- *Loop-Trace Estimators for Multipoint Space-Time Correlations in Quantum Monte Carlo*
-Jiarui Zhao
-https://arxiv.org/abs/2612.10392
+- *Bosonization, Quantum Geometry, and Nonreciprocal Plasmons in Inversion- and Time-Reversal-Breaking One-Dimensional Metals*
+Miguel A. Cazalilla
+https://arxiv.org/abs/2612.11951
 
-- *Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions*
-Kaiyucan Cao, Jian Wang
-https://arxiv.org/abs/2612.09455
+- *$\mathbb{Z}_2$ Wigner crystal*
+Naoto Nakatsuji, M. Nabil Y. Lhachemi, Lei Chen, Valentin Crépel, Jennifer Cano
+https://arxiv.org/abs/2612.11921
