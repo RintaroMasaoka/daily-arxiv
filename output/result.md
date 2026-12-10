@@ -1,27 +1,27 @@
-- *Critical States with Chiral Entanglement Spectra from Local Constraints*
-Hyun-Yong Lee, Naoki Kawashima
-https://arxiv.org/abs/2612.11998
+- *(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions*
+Matthew Buican, Okasha Uddin
+https://arxiv.org/abs/2612.13937
 
-- *Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects*
-Bokai Liang, Hong Yao
-https://arxiv.org/abs/2612.12659
+- *Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators*
+Matteo Scandi, Álvaro M. Alhambra
+https://arxiv.org/abs/2612.13803
 
-- *Invertible phases of 1D parafermions via equivariant graded central simple algebras and their Brauer group*
-Thomas Quella, Brae Vaughan-Hankinson
-https://arxiv.org/abs/2612.13106
+- *Classical algorithms for quantum many-body systems in equilibrium*
+Naixu Guo, Bin Cheng, Patrick Rebentrost, Feng Pan
+https://arxiv.org/abs/2612.15446
 
-- *Full conformal field theory of two-dimensional critical loop models*
-Gefei Cai, Jesper Lykke Jacobsen, Shengzhi Jin, Paul Roux, Hubert Saleur, Xin Sun, Baojun Wu, Zijie Zhuang
-https://arxiv.org/abs/2612.13145
+- *Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions*
+Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz
+https://arxiv.org/abs/2612.14696
 
-- *Linear interpolation of many-body quantum states needs a long-range quantum channel*
-Ryohei Kobayashi, Zhi Li, Beni Yoshida
-https://arxiv.org/abs/2612.11887
+- *Three-dimensional self-avoiding walks, restriction and conformal field theory*
+Denis Bernard
+https://arxiv.org/abs/2612.14802
 
-- *Bosonization, Quantum Geometry, and Nonreciprocal Plasmons in Inversion- and Time-Reversal-Breaking One-Dimensional Metals*
-Miguel A. Cazalilla
-https://arxiv.org/abs/2612.11951
+- *A panorama of the fractional quantum Hall effect through the lens of bootstrap*
+Qiang Gao, Taige Wang
+https://arxiv.org/abs/2612.13837
 
-- *$\mathbb{Z}_2$ Wigner crystal*
-Naoto Nakatsuji, M. Nabil Y. Lhachemi, Lei Chen, Valentin Crépel, Jennifer Cano
-https://arxiv.org/abs/2612.11921
+- *Continuous Thermal Evolution from Reweighted Minimally Entangled Typical Thermal States*
+Rafael D. Soares, Alexander Wietek
+https://arxiv.org/abs/2612.13861
