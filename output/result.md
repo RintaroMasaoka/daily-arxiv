@@ -1,27 +1,27 @@
-- *(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions*
-Matthew Buican, Okasha Uddin
-https://arxiv.org/abs/2612.13937
+- *Provably stable quantum thermal phases of matter*
+Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky
+https://arxiv.org/abs/2612.17294
 
-- *Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators*
-Matteo Scandi, Álvaro M. Alhambra
-https://arxiv.org/abs/2612.13803
+- *Robust thermal topological order in sound quantum codes*
+Wojciech De Roeck, Andrew Lucas, Nathan Vandenbosch
+https://arxiv.org/abs/2612.17064
 
-- *Classical algorithms for quantum many-body systems in equilibrium*
-Naixu Guo, Bin Cheng, Patrick Rebentrost, Feng Pan
-https://arxiv.org/abs/2612.15446
+- *Slow umklapp and emergent continuous translation symmetry in low-density states of interacting fermions*
+Andrew Lucas
+https://arxiv.org/abs/2612.15863
 
-- *Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions*
-Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz
-https://arxiv.org/abs/2612.14696
+- *Diffusive Hydrodynamics in Noisy Quantum Systems from Strong-to-Weak Spontaneous Symmetry Breaking: Approach from Microscopic Path Integral*
+Dani Asafov, Olexei I. Motrunich
+https://arxiv.org/abs/2612.15796
 
-- *Three-dimensional self-avoiding walks, restriction and conformal field theory*
-Denis Bernard
-https://arxiv.org/abs/2612.14802
+- *Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem*
+Song Cheng
+https://arxiv.org/abs/2612.16862
 
-- *A panorama of the fractional quantum Hall effect through the lens of bootstrap*
-Qiang Gao, Taige Wang
-https://arxiv.org/abs/2612.13837
+- *Renormalisation Group Flow in Long Range Ising Model with Disorder*
+Parijat Dey, Dipyendu Dhar
+https://arxiv.org/abs/2612.15684
 
-- *Continuous Thermal Evolution from Reweighted Minimally Entangled Typical Thermal States*
-Rafael D. Soares, Alexander Wietek
-https://arxiv.org/abs/2612.13861
+- *When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions*
+Vincenzo Alba
+https://arxiv.org/abs/2612.16447
