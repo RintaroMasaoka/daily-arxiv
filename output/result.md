@@ -1,27 +1,27 @@
-- *Provably stable quantum thermal phases of matter*
-Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky
-https://arxiv.org/abs/2612.17294
+- *Can quantum systems thermalize by locally dissipating energy?*
+Milton Aguilar
+https://arxiv.org/abs/2612.17690
 
-- *Robust thermal topological order in sound quantum codes*
-Wojciech De Roeck, Andrew Lucas, Nathan Vandenbosch
-https://arxiv.org/abs/2612.17064
+- *Quantum many-body cat maps and the Second Law of Thermodynamics*
+Ania Freymond, Anton Kapustin
+https://arxiv.org/abs/2612.18063
 
-- *Slow umklapp and emergent continuous translation symmetry in low-density states of interacting fermions*
-Andrew Lucas
-https://arxiv.org/abs/2612.15863
+- *Projective crystal symmetry in magnons of collinear-ordered anisotropic magnetic materials*
+Arist Zhenyuan Yang, Y. X. Zhao
+https://arxiv.org/abs/2612.18271
 
-- *Diffusive Hydrodynamics in Noisy Quantum Systems from Strong-to-Weak Spontaneous Symmetry Breaking: Approach from Microscopic Path Integral*
-Dani Asafov, Olexei I. Motrunich
-https://arxiv.org/abs/2612.15796
+- *Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes*
+Pavel Kos, Kristian Knakkergaard Nielsen
+https://arxiv.org/abs/2612.19000
 
-- *Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem*
-Song Cheng
-https://arxiv.org/abs/2612.16862
+- *Strong-to-Weak Spontaneous Symmetry Breaking in Monitored Clifford Matchgate Circuits*
+Alessio Paviglianiti
+https://arxiv.org/abs/2612.17818
 
-- *Renormalisation Group Flow in Long Range Ising Model with Disorder*
-Parijat Dey, Dipyendu Dhar
-https://arxiv.org/abs/2612.15684
+- *Exact Entanglement Negativity in the Dirac CFT*
+Clay Cordova, Taeyeon Kim, Badis Labbedi
+https://arxiv.org/abs/2612.18718
 
-- *When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions*
-Vincenzo Alba
-https://arxiv.org/abs/2612.16447
+- *Phase diagram of the SU(4) bilinear-biquadratic Hida spin chain*
+Sylvain Capponi, Philippe Lecheminant, Keisuke Totsuka
+https://arxiv.org/abs/2612.17674
