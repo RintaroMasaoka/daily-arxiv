@@ -1,27 +1,27 @@
-- *Can quantum systems thermalize by locally dissipating energy?*
-Milton Aguilar
-https://arxiv.org/abs/2612.17690
+- *A quasi local preparation circuit of the three fermion Walker Wang state*
+Peilun Han
+https://arxiv.org/abs/2612.21018
 
-- *Quantum many-body cat maps and the Second Law of Thermodynamics*
-Ania Freymond, Anton Kapustin
-https://arxiv.org/abs/2612.18063
+- *Holographic Construction of Pure and Mixed Non-Invertible Cluster States*
+Jian-Hao Zhang, Zhen Bi, Yizhi You
+https://arxiv.org/abs/2612.20822
 
-- *Projective crystal symmetry in magnons of collinear-ordered anisotropic magnetic materials*
-Arist Zhenyuan Yang, Y. X. Zhao
-https://arxiv.org/abs/2612.18271
+- *Can a Quantum Impurity Lose an Infinite Amount of Entropy upon Cooling?*
+Yuya Kusuki
+https://arxiv.org/abs/2612.21074
 
-- *Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes*
-Pavel Kos, Kristian Knakkergaard Nielsen
-https://arxiv.org/abs/2612.19000
+- *Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets*
+Meng Cheng, Jiechao Feng, Wei Li, Ian Moult, Gordon Rogelberg, Bo Wang, Taige Wang
+https://arxiv.org/abs/2612.22956
 
-- *Strong-to-Weak Spontaneous Symmetry Breaking in Monitored Clifford Matchgate Circuits*
-Alessio Paviglianiti
-https://arxiv.org/abs/2612.17818
+- *Composite fermion theory of quantum-geometry-driven fractional quantization and transition beyond Landau-level paradigm*
+Hao Jin, Wang Yao
+https://arxiv.org/abs/2612.20540
 
-- *Exact Entanglement Negativity in the Dirac CFT*
-Clay Cordova, Taeyeon Kim, Badis Labbedi
-https://arxiv.org/abs/2612.18718
+- *Searching for non-rational Virasoro CFTs with the modular bootstrap*
+Maddalena Ferragatta, Francesco Russo, Balt C. van Rees
+https://arxiv.org/abs/2612.22731
 
-- *Phase diagram of the SU(4) bilinear-biquadratic Hida spin chain*
-Sylvain Capponi, Philippe Lecheminant, Keisuke Totsuka
-https://arxiv.org/abs/2612.17674
+- *Beyond Bond Dimension: Neural Backflow String-Bond States for Chiral Topological Order*
+Haojie Shen, Rui Wang
+https://arxiv.org/abs/2612.20421
