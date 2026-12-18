@@ -1,27 +1,27 @@
-- *Global Markovianity of Two-Dimensional Quantum Gibbs States: Quasi-Locality of Quantum Belief Propagation and Its Limitations*
+- *Quantum Thermal States Are Globally Markov at Any Temperature*
 Hideaki Nishikawa, Tomotaka Kuwahara
-https://arxiv.org/abs/2612.25936
+https://arxiv.org/abs/2612.29166
 
-- *Universal rotational invariance of three-dimensional spin models*
-Zhongpu Qiu
-https://arxiv.org/abs/2612.26587
+- *Continuous non-invertible symmetries in the Potts model*
+Arkya Chatterjee, Nathanan Tantivasadakarn
+https://arxiv.org/abs/2612.29417
 
-- *Metrological Characterization of Strong-to-Weak Spontaneous Symmetry Breaking*
-Chang Liu, Wen Wei Ho
-https://arxiv.org/abs/2612.26716
+- *Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing*
+Zhou-Quan Wan, Shao-Kai Jian
+https://arxiv.org/abs/2612.27382
 
-- *Intrinsic fractional Josephson effect*
-Taige Wang, Da-Chuan Lu, Ashvin Vishwanath
-https://arxiv.org/abs/2612.25289
+- *Classification of quantum codes from symmetry and duality*
+Alexander Essery, Nikolas P. Breuckmann
+https://arxiv.org/abs/2612.29331
 
-- *Spin coherent eigenstates in anisotropic Heisenberg models*
-Felix Gerken, Thore Posske
-https://arxiv.org/abs/2612.27165
+- *Deconfined quantum critical points on the fuzzy sphere: absence of symmetric fixed points in the SO(5) nonlinear sigma model with Wess-Zumino-Witten term*
+Lidia Stocker, Emilie Huffman, Johannes S. Hofmann
+https://arxiv.org/abs/2612.27410
 
-- *Tripartite junction law for the boundary dimension of PEPS*
-Kang Wang, Zhehao Dai
-https://arxiv.org/abs/2612.26128
+- *Charge-Conserving Full Eigenstate Thermalization Hypothesis*
+Ning Sun
+https://arxiv.org/abs/2612.28959
 
-- *Long-range column order and spectral quasi-degeneracy in the quantum compass model*
-Kirill Shtengel
-https://arxiv.org/abs/2612.25337
+- *Structure constants in conformal field theories from entanglement bootstrap*
+Joydeep Naskar
+https://arxiv.org/abs/2612.29315
