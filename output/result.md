@@ -1,27 +1,31 @@
-- *Quantum Thermal States Are Globally Markov at Any Temperature*
-Hideaki Nishikawa, Tomotaka Kuwahara
-https://arxiv.org/abs/2612.29166
+- *Lieb-Schultz-Mattis theorem for Kramers-Wannier self-dual qubit chains*
+Jie-Yu Zhang, Xiang-You Huang, Peng Ye
+https://arxiv.org/abs/2612.39163
 
-- *Continuous non-invertible symmetries in the Potts model*
-Arkya Chatterjee, Nathanan Tantivasadakarn
-https://arxiv.org/abs/2612.29417
+- *Lattice anomaly in free fermions*
+Ken Shiozaki
+https://arxiv.org/abs/2612.33354
 
-- *Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing*
-Zhou-Quan Wan, Shao-Kai Jian
-https://arxiv.org/abs/2612.27382
+- *The generalized Landau paradigm for quasi-local algebras*
+Corey Jones
+https://arxiv.org/abs/2612.31353
 
-- *Classification of quantum codes from symmetry and duality*
-Alexander Essery, Nikolas P. Breuckmann
-https://arxiv.org/abs/2612.29331
+- *Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity*
+Yunchao Zhang, Nisarga Paul
+https://arxiv.org/abs/2612.29534
 
-- *Deconfined quantum critical points on the fuzzy sphere: absence of symmetric fixed points in the SO(5) nonlinear sigma model with Wess-Zumino-Witten term*
-Lidia Stocker, Emilie Huffman, Johannes S. Hofmann
-https://arxiv.org/abs/2612.27410
+- *Symmetry-protected multipartite entanglement detects SPTs*
+Michele Del Zotto, Abhijit Gadde, Pavel Putrov, Rajath Radhakrishnan
+https://arxiv.org/abs/2612.37801
 
-- *Charge-Conserving Full Eigenstate Thermalization Hypothesis*
-Ning Sun
-https://arxiv.org/abs/2612.28959
+- *The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions*
+Ángela Capel, Álvaro M. Alhambra, David Pérez-García
+https://arxiv.org/abs/2612.37553
 
-- *Structure constants in conformal field theories from entanglement bootstrap*
-Joydeep Naskar
-https://arxiv.org/abs/2612.29315
+- *Mixed-state quantum topological order without topological entanglement*
+Mircea Bejan, Curt von Keyserlingk
+https://arxiv.org/abs/2612.29500
+
+⚠ cond-mat.str-el の新着が 182 件あり、取得上限（100件）を超えたため一部の論文を取得できていません
+
+⚠ cond-mat.stat-mech の新着が 210 件あり、取得上限（100件）を超えたため一部の論文を取得できていません
