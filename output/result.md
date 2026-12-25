@@ -1,31 +1,27 @@
-- *Lieb-Schultz-Mattis theorem for Kramers-Wannier self-dual qubit chains*
-Jie-Yu Zhang, Xiang-You Huang, Peng Ye
-https://arxiv.org/abs/2612.39163
+- *Gauge theoretic approach can predict microscopically forbidden quantum phases of matter*
+Kangle Li, Liujun Zou
+https://arxiv.org/abs/2612.40998
 
-- *Lattice anomaly in free fermions*
-Ken Shiozaki
-https://arxiv.org/abs/2612.33354
+- *A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian*
+Alexander Seidel, Xiang Tang
+https://arxiv.org/abs/2612.41373
 
-- *The generalized Landau paradigm for quasi-local algebras*
-Corey Jones
-https://arxiv.org/abs/2612.31353
+- *Replica probes of the chiral central charge in free fermion systems*
+Julian Gass, Michael Levin
+https://arxiv.org/abs/2612.39863
 
-- *Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity*
-Yunchao Zhang, Nisarga Paul
-https://arxiv.org/abs/2612.29534
+- *Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries*
+Nai Chao Hu
+https://arxiv.org/abs/2612.39805
 
-- *Symmetry-protected multipartite entanglement detects SPTs*
-Michele Del Zotto, Abhijit Gadde, Pavel Putrov, Rajath Radhakrishnan
-https://arxiv.org/abs/2612.37801
+- *Conformal bootstrap for Conformal Loop Ensembles*
+Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang
+https://arxiv.org/abs/2612.41188
 
-- *The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions*
-Ángela Capel, Álvaro M. Alhambra, David Pérez-García
-https://arxiv.org/abs/2612.37553
+- *Exact matrix product states for fractional Chern insulators in ideal bands*
+Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crépel
+https://arxiv.org/abs/2612.39802
 
-- *Mixed-state quantum topological order without topological entanglement*
-Mircea Bejan, Curt von Keyserlingk
-https://arxiv.org/abs/2612.29500
-
-⚠ cond-mat.str-el の新着が 182 件あり、取得上限（100件）を超えたため一部の論文を取得できていません
-
-⚠ cond-mat.stat-mech の新着が 210 件あり、取得上限（100件）を超えたため一部の論文を取得できていません
+- *Continuous Symmetry Breaking and Multi-partite Entanglement Witness*
+Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
+https://arxiv.org/abs/2612.41417
