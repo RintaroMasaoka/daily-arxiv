@@ -1,27 +1,27 @@
-- *Gauge theoretic approach can predict microscopically forbidden quantum phases of matter*
-Kangle Li, Liujun Zou
-https://arxiv.org/abs/2612.40998
+- *Typicality of non-integrability in spin systems*
+Wojciech De Roeck, Amirali Hannani, Ravish Mehta
+https://arxiv.org/abs/2612.44921
 
-- *A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian*
-Alexander Seidel, Xiang Tang
-https://arxiv.org/abs/2612.41373
+- *Generalized Lieb-Schultz-Mattis theorem in one-dimensional aperiodic systems*
+Peiyao Liu, Yixin Ma, Xiao-Qi Sun
+https://arxiv.org/abs/2612.44798
 
-- *Replica probes of the chiral central charge in free fermion systems*
-Julian Gass, Michael Levin
-https://arxiv.org/abs/2612.39863
+- *Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification*
+Xing-Yu Ren, Yu-An Chen, Qing-Rui Wang, Zheng-Cheng Gu
+https://arxiv.org/abs/2612.42487
 
-- *Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries*
-Nai Chao Hu
-https://arxiv.org/abs/2612.39805
+- *Sharp asymptotic bound on the critical temperature of planar Ising ferromagnets*
+Thomas Schürmann
+https://arxiv.org/abs/2612.42708
 
-- *Conformal bootstrap for Conformal Loop Ensembles*
-Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang
-https://arxiv.org/abs/2612.41188
+- *Isometric Tensor Networks for Local Two-Dimensional Stabilizer States*
+Kaito Kobayashi, Frank Pollmann
+https://arxiv.org/abs/2612.43703
 
-- *Exact matrix product states for fractional Chern insulators in ideal bands*
-Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crépel
-https://arxiv.org/abs/2612.39802
+- *Three-density correlations, triplet amplitudes, and the dispersion of the density-wave mode for three-body interactions in fractional quantum Hall fluids*
+Abhijeet Patel, Rakesh K. Dora, Ajit C. Balram
+https://arxiv.org/abs/2612.41892
 
-- *Continuous Symmetry Breaking and Multi-partite Entanglement Witness*
-Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
-https://arxiv.org/abs/2612.41417
+- *Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases*
+Kai-Ming Zhang, Li-Xiang Cen, Jianwei Xu
+https://arxiv.org/abs/2612.42138
