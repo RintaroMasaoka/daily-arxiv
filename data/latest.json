@@ -1,625 +1,78 @@
 {
-  "fetched_at": "2026-12-31T08:34:47.891000+09:00",
-  "date_from": "2026-12-28",
-  "date_to": "2026-12-29",
+  "fetched_at": "2027-01-01T07:31:09.417641+09:00",
+  "date_from": "2026-12-29",
+  "date_to": "2026-12-30",
   "categories_queried": [
     "cond-mat.str-el",
     "cond-mat.stat-mech"
   ],
   "total_results": {
-    "cond-mat.str-el": 40,
-    "cond-mat.stat-mech": 57
+    "cond-mat.str-el": 55,
+    "cond-mat.stat-mech": 63
   },
   "papers": [
     {
-      "arxiv_id": "2612.45614",
-      "title": "Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet",
+      "arxiv_id": "2612.47342",
+      "title": "Orbital-optimized SU(2) spin-adapted quantum-selected configuration interaction for transition-metal clusters",
       "authors": [
-        "Rintaro Eto",
-        "Rikuo Koitabashi",
-        "Hiroki Nakahara",
-        "Masahito Mochizuki"
+        "Hampus Brunander",
+        "Emanuele Ricci",
+        "Werner Dobrautz"
       ],
-      "abstract": "We study spin and charge dynamics of the four-sublattice tetrahedral magnetic state of the single-orbital triangular-lattice Hubbard model at three-quarter filling. Using the random-phase approximation on top of a self-consistent Hartree-Fock solution, we obtain the dynamical spin and charge structure factors from a common spin-charge susceptibility matrix. In addition to low-energy spin waves, the spectra exhibit dispersive excitations with finite-frequency weight in both spin and charge channels, despite the absence of static charge disproportionation. A transformation to sublattice-dependent spin quantization axes reveals that these excitations carry fluctuations of the local magnetic-moment amplitudes, which cannot be described by a linear spin-wave theory of fixed-length moments. We identify these modes as itinerant magnetoexcitons with coupled spin-amplitude and charge-density character, arising without spin-orbit coupling. We further show that a symmetry-allowed spin-orbit coupling gaps out all three Goldstone magnons, while a subset of the magnetoexcitonic modes remains sharp below the particle-hole continuum, free from Landau damping, even near an instability toward incommensurate magnetic order. A Zeeman field lifts the degeneracies of the magnetoexcitonic branches, while the tetrahedral symmetry leads to a pseudo-Goldstone mode whose gap is predicted to scale quadratically with the magnetic field. Our results highlight the importance of longitudinal spin dynamics in the excitation spectra of itinerant noncoplanar magnets.",
+      "abstract": "Transition-metal clusters are important targets for quantum computing, since their strongly correlated electrons and energetically close spin states challenge classical methods. Quantum-selected configuration interaction (QSCI), or sample-based quantum diagonalization, diagonalizes the electronic Hamiltonian classically in a subspace of Slater determinants sampled on a quantum device. These determinants are generally not spin eigenfunctions, and the resulting states can be spin-contaminated. We develop a fully spin-adapted QSCI, which uses the graphical unitary group approach to diagonalize the Hamiltonian in all configuration state functions (CSFs) of the target spin on the sampled configurations. With a new socket interface, spin-adapted QSCI and other quantum solvers can serve as the active-space solver in complete active space self-consistent field (CASSCF) calculations with the open-source quantum chemistry code OpenMolcas. We sample Krylov states and randomized time evolutions (SqDRIFT) for N$_2$ and an iron-sulfur dimer. For N$_2$, the CSF subspace is up to 34 times smaller at equal error than the determinant subspace commonly used in QSCI. For the iron-sulfur dimer, the CSF subspace converges to the singlet ground state, while the determinant subspace remains spin-contaminated. From the same samples, we construct the CSF subspaces of all other spins and extract the magnetic exchange coupling $J$ from their energies. With an active space of 22 electrons in 16 orbitals, SqDRIFT samples from an IBM quantum processor reproduce $J$ from an exact classical calculation to within 7%. In CASSCF, the orbital optimization nearly doubles $J$, which our method with SqDRIFT samples reproduces to about 1%.",
       "categories": [
+        "physics.chem-ph",
         "cond-mat.str-el",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47300",
+      "title": "Magnetic Vortex Lines and Their Fractional Endpoints",
+      "authors": [
+        "Sven Harder",
+        "Adar Sharon"
+      ],
+      "abstract": "Vortex lines, thin solenoids of magnetic flux, are the basic magnetic line operators of 2+1 dimensional gauge theories. We study vortex lines of flux $π$, whose endpoints are operators of half-integer magnetic charge, in four critical gauge theories at a large number of flavors: scalar QED$_3$, QED$_3$, Gross-Neveu-QED$_3$ and Higgs-Yukawa-QED$_3$. Many of these lines carry an 't Hooft anomaly which forbids them from becoming trivial at long distances. We determine in each theory whether the line becomes a nontrivial conformal line or breaks a symmetry spontaneously. When the line is conformal, we compute the scaling dimensions of its endpoints and use them to diagnose dualities. In scalar QED$_3$ the line breaks a $\\mathbb{Z}_2$ symmetry at large numbers of flavors, but we argue that below a critical number, which we estimate to lie between four and five, it flows to a conformal line, which for one flavor is dual to the halon of the $O(2)$ model. In Higgs-Yukawa-QED$_3$ we find two new conformal lines, exchanged by its self-duality, which we expect to flow to the electric and magnetic anyons of the $\\mathbb{Z}_2$ gauge theory in which the Higgs field condenses. With two flavors, where Higgs-Yukawa-QED$_3$ is conjectured to be dual to the self-dual multicritical point of the staggered Fradkin-Shenker model, we find that the endpoints support an emergent mirror symmetry at a similar level to local operators.",
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47234",
+      "title": "Doping-hysteretic anisotropy in rhombohedral graphene",
+      "authors": [
+        "Jin Zhao",
+        "Lauren I. Massaro",
+        "Haoran Yan",
+        "Yudong Wu",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Yao Wang",
+        "Jiang-Xiazi Lin"
+      ],
+      "abstract": "Rhombohedral multilayer graphene provides a crystalline flat-band platform for strongly correlated electrons and the competing orders they generate. Here, we use angle-resolved transport measurements to uncover a non-magnetic electronic order that breaks rotational symmetry in rhombohedral hexalayer graphene. This order manifests as an extreme resistance anisotropy that activates when the Fermi level crosses a van Hove singularity and persists as a hysteretic memory during a wide range of doping sweeps. By tracking its evolution under an out-of-plane magnetic field and near an orbital ferromagnetic phase, we reveal a phenomenological competition between the anisotropic order and orbital magnetism: the anisotropic order is suppressed when valley polarization dominates, but re-enters near field compensation. These results reveal a hidden electronic order in rhombohedral graphene that parallels the phenomenology of intertwined orders.",
+      "categories": [
         "cond-mat.mes-hall",
-        "cond-mat.mtrl-sci"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45568",
-      "title": "Electronic echoes in two-dimensional Fermi liquids: Nonlinear response and Fermi-surface memory",
-      "authors": [
-        "Daniel G. Barci",
-        "Rui Aquino"
-      ],
-      "abstract": "During collisionless phase mixing, a Fermi liquid retains the phase information of an initial density perturbation in the angular structure of its Fermi-surface deformation. Electronic echoes provide a means of recovering this information through nonlinear density spectroscopy. We investigate this phenomenon in a two-dimensional Fermi liquid subjected to two spatially modulated pulses. Using nonlinear bosonization, we derive the fully retarded three-point density susceptibility and show that it factorizes into the noninteracting susceptibility and three linear dielectric factors. We identify two distinct contributions to the nonlinear density response, originating from the refocusing of particle-hole excitations and the coherent mixing of zero-sound modes. We introduce an angular fidelity to quantify the reconstruction of the initial Fermi-surface deformation and derive its dependence on the Landau interaction parameter. By tailoring the temporal profile of the excitation pulses, we demonstrate how the collective contribution can be selectively suppressed, allowing controlled recovery of the angular deformation. Our results establish electronic echoes as a spectroscopic probe of dynamical memory and angular correlations in Fermi liquids.",
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.other",
-        "cond-mat.quant-gas"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45422",
-      "title": "Fermionic mixed-state entanglement from correlations alone",
-      "authors": [
-        "Ali G. Moghaddam",
-        "Saeed H. Abedinpour",
-        "Teemu Ojanen"
-      ],
-      "abstract": "Entanglement is a central resource in quantum information science and a key diagnostic of many-body systems, yet quantifying it for mixed states remains a formidable challenge. Even computable measures such as the logarithmic negativity require the full many-body density matrix. Two-point correlations, by contrast, are efficiently computable with standard many-body methods and routinely measured in quantum simulators. Here we develop a framework for detecting and estimating mixed-state entanglement in interacting fermionic systems from two-point correlations alone, and obtain easily computable expressions in terms of the correlation matrix that apply to any fermionic state. The indicators form three families, parameterized by a Rényi index, which are non-negative, vanish if and only if the inter-subsystem correlations vanish, and are independent of the Fock basis choice. For suitable index ranges, all indicators are provably monotone under non-selective local orbital measurements for arbitrary states, and one family is moreover non-increasing under general local Gaussian channels. A no-go result shows that no such indicator can be monotone under selective local orbital measurements, so our indicators attain the strongest monotonicity possible within this framework. Simulations of free and interacting fermionic chains, including topological and strongly correlated regimes, show how well the indicators capture mixed-state entanglement. Our results clarify both the power and the fundamental limits of the correlation matrix as a probe of entanglement beyond pure states, turning it, already available from standard calculations and experiments, into a practical tool for studying mixed-state entanglement in many-body systems, quantum simulators and quantum computers.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech",
         "cond-mat.str-el"
       ]
     },
     {
-      "arxiv_id": "2612.45419",
-      "title": "Holographic equilibration, Part I: Conserved Charges and Beyond Membrane Theory",
+      "arxiv_id": "2612.47233",
+      "title": "Hysteretic Charge Order from Flat-Band Susceptibility and Anharmonic Lattice Memory",
       "authors": [
-        "Dmitry S. Ageev",
-        "Vladimir A. Bykov"
+        "Haoran Yan",
+        "Wangqian Miao",
+        "Jin Zhao",
+        "Ziyan Zhu",
+        "Jiang-Xiazi Lin",
+        "Yao Wang"
       ],
-      "abstract": "In this paper we study how the initial thermal state influences the approach to local equilibrium following a homogeneous quench in a holographic conformal field theory with a conserved \\(U(1)\\) charge. We classify admissible transitions between thermal states and follow the evolution of entanglement entropy, spatial Wilson loops and two-point functions of neutral and charged operators from early times to saturation. To generalize the membrane description of entanglement growth to other nonlocal observables, we reformulate the macroscopic dynamics of the dual extremal surfaces in momentum space. Their critical configurations trace out a single curve in the plane of spatial and temporal momenta, even when the membrane tension is multivalued. The final state determines the curve, while the initial state selects a point on it. The geometry of the curve unifies the description of growth and saturation and reveals the relation between the characteristic velocities of equilibration and the butterfly velocity. For charged correlators, we find that the quasinormal spectrum of the final black hole defines an analogous momentum curve, with the initial screening momentum selecting a point on it.",
+      "abstract": "Flat-band electronic systems provide an ideal setting for correlated phases because the strong suppression of kinetic energy greatly enhances electronic susceptibilities. At the same time, the emergence of flat bands often coincides with metastable lattice structures that supply soft lattice modes and multiple nearby structural configurations, thereby creating a natural route to ordered states with hysteretic memory. Here, we develop a theoretical framework for such coupled electron-lattice behavior in flat-band two-dimensional materials and explore its consequences, using rhombohedral multilayer graphene as a representative example. We show that Fermi-surface nesting near a van Hove singularity can drive a stripe-like charge-density-wave instability of the flat-band electrons. Once established, this order breaks both translational and rotational symmetries and can imprint itself onto an anharmonic superlattice distortion, producing doping hysteresis, transport anisotropy, and magnetic-field suppression consistent with recent experiments. Within this picture, the observed hysteretic anisotropy reflects a subleading charge instability that becomes imprinted into a metastable lattice distortion. More broadly, the framework points to a general mechanism, together with an experimentally accessible signature, for the memory of electronic order in flat-band materials.",
       "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "cond-mat.str-el",
-        "gr-qc",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45367",
-      "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
-      "authors": [
-        "Hyungrok Kim"
-      ],
-      "abstract": "We study domain walls in three-dimensional adjusted higher gauge theories. In three dimensions, the electric flux of a two-form potential is a quantised constant, which labels superselection sectors. We show that the adjustment turns this flux into a dynamical Chern-Simons level: a single theory contains Yang-Mills-Chern-Simons theories at an infinite series of levels as its sectors; the theta angle of the two-form potential selects the one of lowest energy. A charged wall is therefore both a Brown-Teitelboim membrane and a level-changing interface: the flux jumps by the charge and the level by the 't Hooft anomaly of the worldsheet theory, so that the level can relax by bubble nucleation. We construct such worldsheet theories from the 2-group data. For the string 2-group of SU(2) at level one, the walls with chiral fermions between consecutive levels are expected to carry consecutive unitary minimal models (plus a free boson). If the one-form gauge group is disconnected, the flux also determines the unbroken gauge group and the discrete part of the level; a level-changing wall can then end on a vortex. For instance, if SU(2) is broken to its centre, the sectors alternate between the toric code and the double semion model although the two-form potential and the gauge field no longer interact locally. Further examples are the T-duality 2-group and a doubled string 2-group, whose walls separate discrete gauge theories of different order and Turaev-Viro theories, respectively. As a by-product, we show that a gauge 2-group with compact one-form gauge group admits an adjustment if and only if its connected part does and that the extension is essentially unique.",
-      "categories": [
-        "hep-th",
-        "cond-mat.str-el",
-        "math-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45355",
-      "title": "Electronic and magnonic nematic director in mirrorless $C_4$ altermagnets",
-      "authors": [
-        "Sarbajit Mazumdar",
-        "Matteo Dürrnagel",
-        "Jonas Issing",
-        "Jannis Seufert",
-        "Tobias Müller",
-        "Lennart Klebl",
-        "Ronny Thomale",
-        "Michael Klett"
-      ],
-      "abstract": "Crystalline mirror or glide lines pin the nodes of the spin splitting in typical $d$-wave altermagnets, and thereby fix their $d_{xy}$ or $d_{x^2-y^2}$ nodal structure. In mirrorless $C_4$ altermagnets, the carrier density controls, at fixed magnetic order, the relative weight of the coexisting $d_{xy}$ and $d_{x^2-y^2}$ harmonics at the Fermi level, characterized by a nematic director whose formalism also applies to chiral magnons in the insulating phase. From first-principles studies, Hollandite $α$-MnO$_2$ in the C2 antiferromagnetic configuration suggests itself as a material candidate where mirrorless $d$-wave altermagnetism is realized.",
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.mes-hall"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45285",
-      "title": "Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution",
-      "authors": [
-        "Chen Bai",
-        "Akihiro Miyata",
-        "Weibo Mao",
-        "Masahiro Nozaki"
-      ],
-      "abstract": "We study the time evolution from a spatially inhomogeneous initial system described by a two-dimensional holographic conformal field theory (CFT), which admits a gravitational description. In a specific parameter regime, the initial system approximately consists of mutually unentangled subregions, and the time evolution can introduce interactions between them. We find that, during this time evolution, the entanglement entropy grows logarithmically in time, as in previous joining quench studies. Unlike in previous studies, it also increases or decreases in time by an amount proportional to the characteristic energy scale of the initial system. Furthermore, we apply an effective model, the line tension picture, to describe this entanglement dynamics. We express the entanglement cost in this picture in terms of the chiral and anti-chiral energy densities. On the gravity side, we express the growth of the black hole interior in terms of these energy densities. With these results, we further clarify the relation among two-dimensional holographic CFTs, their gravity duals, and effective models inspired by quantum circuits.",
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "cond-mat.str-el",
-        "gr-qc"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45257",
-      "title": "Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems",
-      "authors": [
-        "Arkaprava Sil",
-        "Rahul Chauhan",
-        "Prasant Mallik",
-        "Ayan Sahoo",
-        "Anindita Bera",
-        "Debraj Rakshit",
-        "Sudipto Singha Roy"
-      ],
-      "abstract": "Long-range interacting quantum systems provide a setting in which each spin can interact with many other spins across the system, leading to a nontrivial spatial distribution of quantum correlations and resources. Understanding these properties from measurements on the complete many-body state can be challenging, particularly for large systems. This motivates the question of whether partial access to a quantum state, through measurements on a small number of spins, can nevertheless provide useful information about its global properties. Here, we investigate this question in a one-dimensional long-range spin-$1/2$ XXZ model, focusing on quantum magic, or nonstabilizerness, and its relation to entanglement. We show that the stabilizer Rényi entropy (SRE) of a nearest-neighbor two-qubit reduced state retains characteristic features of the full-system SRE across different quantum phases. For more distant spin pairs, pairwise SRE can remain appreciable even when concurrence is strongly suppressed. We further find that SRE and concurrence respond differently to missing couplings, and their spatial patterns together provide information about the interaction network. We then study nonlocal magic across bipartitions using the nonlocal min-relative entropy. Unlike entanglement entropy, nonlocal magic exhibits a stronger dependence on the choice of bipartition, particularly in the XY and continuous-symmetry-breaking phases. Finally, following global quantum quenches, we find that entanglement can increase even when the SRE of a reduced subsystem decreases. Our results demonstrate the complementary information provided by entanglement and nonstabilizerness and the usefulness of partial access to many-body quantum states.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.str-el"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45197",
-      "title": "Hidden Local Symmetry Breaking and the Evolution from Long-Range Order to Short-Range Magnetic Correlations in Mg\\textsuperscript{2+}-Substituted Mn\\textsubscript{3}TeO\\textsubscript{6}",
-      "authors": [
-        "K. Ramesh Kumar",
-        "Athira Babu",
-        "Leighanne C. Gallington",
-        "Mohamed Kandil",
-        "Pradip Karki",
-        "Xudong Huai",
-        "Wencan Jin",
-        "Thao T. Tran"
-      ],
-      "abstract": "Understanding how local symmetry and electronic structure govern magnetic phase evolution is important for controlling magnetic correlations across length and energy scales, but it remains a fundamental challenge. We study the emergence of magnetic correlations in Mn\\textsubscript{3\\textminus{}\\textit{x}}Mg\\textsubscript{\\textit{x}}TeO\\textsubscript{6} (\\(0.75 \\leq x \\leq 2.25\\)). With increasing Mg\\textsuperscript{2+} content, the Néel temperature and the magnitude of the Curie--Weiss temperature progressively decrease, accompanied by a broadening of the sharp anomaly in heat capacity. The recovery of magnetic entropy approaching \\(R\\ln 6\\) per mole of Mn, the expected value for spin-5/2, indicates that the high-spin configuration is preserved despite substantial changes in collective magnetic behavior. At high substitution level \\textit{x} = 2.25, the emergence of non-Curie power-law behavior suggests short-range magnetic correlations. Pair distribution function analysis and second-harmonic generation provide evidence consistent with local inversion symmetry breaking despite the preservation of average centrosymmetric trigonal structure. Bonding analysis and spin density maps provide microscopic insights into the perturbations of magnetic exchange pathways upon substitution. These results suggest that the interplay between magnetic lattice topology, local symmetry, and electronic structure plays a vital role in the evolution from long-range to short-range magnetic correlations, highlighting the potential of local chemical modification as a design parameter for controlling collective magnetic states.",
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.mtrl-sci"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45139",
-      "title": "Quantum KdV charges in Carrollian conformal field theory",
-      "authors": [
-        "Yoshiki Fukusumi",
-        "Himanshu Parihar"
-      ],
-      "abstract": "We construct the quantum Korteweg-de Vries (KdV) charges of two-dimensional Carrollian conformal field theory whose symmetry algebra is the centrally extended BMS$_3$ algebra with superrotation current $T$ and supertranslation current $M$. Contracting the Virasoro KdV charges on the vacuum that the ultra-relativistic limit selects, we obtain a closed form expression for all spins. The resulting charges form a supertranslation tower $I^M_{2n-1}$ that is given by the classical part of the Virasoro charge transcribed to $M$, and a mixed tower $I^L_{2n-1}$, linear in $T$ which inherits genuine quantum corrections. An intrinsic construction on the BMS$_3$ cylinder reproduces this through spin six and shows that the corrections are required for commutativity. On highest-weight modules the charges are non-diagonalisable, their generalised eigenvalues are polynomial in $(h_L,h_M,c_L,c_M)$ and depend on a descendant only through its oscillator content, and resum the KdV-deformed characters into closed infinite products. The construction extends to the Carrollian $W_N$-algebras built from free fields. For $N=3$ we obtain the charges of spins $2$, $3$, $5$ and $6$ from the quantum Boussinesq hierarchy and find a one-loop term that no local lower charge can absorb, together with algebraic generalised eigenvalues whose characters nevertheless remain in closed form.",
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "cond-mat.str-el",
-        "math-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45129",
-      "title": "Emergence of gapped spin liquid phase in the spin-$\\frac{1}{2}$ $J_1-J_2-J_3$ Heisenberg model on the square lattice: a bosonic RVB theory",
-      "authors": [
-        "Ke-Wei Huang",
-        "Tao Li"
-      ],
-      "abstract": "We investigate the ground-state phase diagram of the spin-$\\frac{1}{2}$ $J_1$-$J_2$-$J_3$ Heisenberg model on the square lattice within the framework of bosonic resonating valence bond (RVB) theory. Guided by a semiclassical analysis of the model, we develop a systematic approach to constructing Schwinger boson mean-field ansätze for the competing quantum phases. The resulting mean-field phase diagram features an extended region of a gapped spin liquid that emerges continuously from the collinear Néel-ordered phase. We assess the effects of Gutzwiller projection using both a cluster approximation developed in this work and variational Monte Carlo simulations of fully projected RVB states on finite lattices. Remarkably, the spin liquid region survives Gutzwiller projection and extends to $J_2=0$, despite the enhanced tendency toward valence-bond crystal order revealed by our unrestricted optimization of the RVB amplitudes. We further argue that the spin liquid can be locally stable against Gaussian gauge fluctuations despite the staggered $U(1)$ gauge symmetry of the underlying mean-field ansatz. Central to this argument is the exact enforcement of the local single-occupancy constraint in deriving the low-energy effective action for the emergent gauge field. Our results suggest that a fully symmetric gapped $Z_2$ spin liquid can emerge continuously from a collinear Néel-ordered phase.",
-      "categories": [
-        "cond-mat.str-el"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45036",
-      "title": "Weak Mott insulating Kitaev magnets and their Majoranalogy",
-      "authors": [
-        "Hongquan Lyu",
-        "Si-Yu Pan",
-        "Zhengxing Liu",
-        "Gang v. Chen"
-      ],
-      "abstract": "Most existing Kitaev magnets behave more like weak Mott insulators with a moderate charge gap. With this view, we initiate the theory from the extended Hubbard model in the weak Mott regime instead of the prevailing pairwise spin models. The effective spin model includes the ring-exchange interactions beyond the pairwise spin exchange, such as Heisenberg, Kitaev interactions, and/or other pseudo-dipole interactions. In the absence of an external magnetic field, the dominant ring-exchange contribution is the four-site term. Guided by the bond anisotropy of the Kitaev interaction, we retain the ring-exchange components that preserve the exact solvability, yielding an extended Kitaev model of free Majorana fermions coupled to a static $\\mathbb Z_2$ gauge field. Within a variational framework, several unconventional flux configurations are identified as the ring-exchange couplings vary. The gapless phases exhibit diverse Majorana Fermi surfaces, that are understood from the Lifshitz transitions in the Majorana spectrum and/or the emergence of complex flux configurations. We calculate the SC-RIXS intensity for each phase. Finally, the experimental relevance of this work is discussed.",
-      "categories": [
-        "cond-mat.str-el"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44980",
-      "title": "Chaos and Quasi-Normal Modes of the Lindblad SYK Model",
-      "authors": [
-        "Xianlong Liu",
-        "Jacobus J. M. Verbaarschot",
-        "Jie-ping Zheng"
-      ],
-      "abstract": "In this paper we obtain the quasi-normal modes (QNMs) of the four-body Sachdev--Ye--Kitaev (SYK) model coupled to a Markovian bath using linear jump operators of strength $μ$. Following techniques developed by Dodelson, we obtain the exact Taylor expansion of the retarded Green's function by solving the Schwinger--Dyson (SD) equations of the Lindblad evolution on a Keldysh contour. Performing an analytic continuation using Padé approximants, we obtain approximately the 20 lowest QNMs and their amplitudes. For increasing dissipation strength $μ$, we find exceptional points when a pair of complex conjugate resonances coalesces into a pair of real resonances so that they become purely decaying modes, or vice versa. All the exceptional points for the seven lowest resonances occur below the dissipation strength at which the Lyapunov exponent vanishes. This is consistent with a chaotic--integrable transition from a four-body to a two-body SYK model for the corresponding vectorized Lindblad operator. A full perturbative solution of the kernel equation is obtained as well. An accurate description of the Green's function only requires the five lowest modes, and reproduces the full $μ$-dependence of the Lyapunov exponent. A systematic perturbative solution of the SD equations is also obtained in the large-$μ$ limit.",
-      "categories": [
-        "hep-th",
-        "cond-mat.str-el",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44899",
-      "title": "Th under pressure: effects of electronic correlation on superconductivity",
-      "authors": [
-        "Alberto González-Manzano",
-        "Rolf Heid",
-        "Omar De la Peña-Seaman"
-      ],
-      "abstract": "The structural, electronic, lattice dynamical, electron-phonon coupling and superconducting properties of thorium under applied pressure have been investigated within the framework of density functional perturbation theory. Spin-orbit coupling and electron-electron correlation effects, implemented through the DFT$+U$ approach, were included in the calculations of all relevant quantities. Although these effects are subtle, their inclusion generally improves the agreement with experimental structural properties when moderate correlation strengths in the range of $U=1-2$ eV are considered. The observed reduction in the superconducting critical temperature ($T_c$) with increasing pressure can be explained by a decrease in the density of states at the Fermi level ($N(E_F)$), as well as by a hardening of the phonon spectrum, which in turn leads to a reduction in the electron-phonon coupling parameter ($λ$). When electronic correlations are included, $λ$ and $T_c$ increase primarily due to enhanced electron-phonon matrix elements, which improves the agreement with the experimentally observed pressure dependence of $T_c$. These results suggest that subtle electron-electron correlation effects improve the quantitative description of the superconducting properties of thorium under pressure.",
-      "categories": [
-        "cond-mat.supr-con",
-        "cond-mat.str-el"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44801",
-      "title": "Simulating quantum processors at both extremes of Feynman path spreading",
-      "authors": [
-        "Hao Zhang",
-        "Matthew Otten"
-      ],
-      "abstract": "A quantum system evolves along all possible paths at once, as Feynman showed, and because their number grows exponentially, quantum processors with several tens of qubits can already simulate quantum dynamics beyond the reach of exact classical computation. Yet what an experiment measures is the expectation value of an observable, and most of this value is carried by only part of the paths. We introduce PathTube, which calculates it by choosing a tube that captures the important paths. PathTube works in a basis that moves along with the system, which removes the spreading of paths that a fixed basis creates. For interacting electrons on a lattice, the paths then concentrate, and PathTube follows the few paths that matter most. For circuits that scramble quantum information, they remain widely spread, and PathTube keeps a random selection, so that the errors largely average out. In cases with exact values, PathTube is more accurate than established classical methods with the same number of parameters, often by more than an order of magnitude. It also surpasses the accuracy of Google's Willow quantum processor in two very different recent experiments. For electrons simulated on 72 qubits, it follows the exact magnetization more closely than the processor does. For information scrambled across 65 qubits, where exact values are unavailable, its agreement with the processor implies a signal-to-noise ratio of about 3.7 or higher, given an estimated 2 to 3 for the processor and independent errors. Both experiments, at opposite extremes of path spreading, are thus within classical reach.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.str-el",
-        "physics.comp-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44798",
-      "title": "Generalized Lieb-Schultz-Mattis theorem in one-dimensional aperiodic systems",
-      "authors": [
-        "Peiyao Liu",
-        "Yixin Ma",
-        "Xiao-Qi Sun"
-      ],
-      "abstract": "In the presence of translation and $U(1)$ symmetries, the Lieb-Schultz-Mattis (LSM) theorem forces a trivially gapped ground state to exhibit an integer filling per unit cell. This provides a fundamental constraint on insulators. Weak pattern equivariance is a natural generalization of translation invariance to aperiodic systems. Here we extend this concept to quantum states and prove an LSM theorem for one-dimensional aperiodic systems. We show the asymptotic quantization of the charge expectation value between recurrent patterns in general one-dimensional tilings, including one-dimensional quasicrystals, for a weakly pattern equivariant gapped ground state. Such a phenomenon can be observed on experimental platforms, e.g., Rydberg atom arrays.",
-      "categories": [
-        "cond-mat.str-el",
-        "math-ph",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44701",
-      "title": "Dielectric Constant of a Kondo Insulator",
-      "authors": [
-        "Ari Wugalter",
-        "Pavel Volkov",
-        "Piers Coleman"
-      ],
-      "abstract": "Measurements of the dielectric constant in the Kondo insulator SmB6 show a huge value of $ε\\approx$ 600. We used the single channel Kondo lattice at half-filling as a model for Kondo insulators, and developed a controlled large-N mean field theory for it. Within this mean field theory, we calculate the transverse conductivity and obtain an analytic estimate of the dielectric constant in terms of the conduction-band plasma frequency and direct hybridization gap. Building on earlier hybridized-band calculations of the dielectric response, we compare the electric and orbital magnetic responses. We have also calculated the magnetic permeability, which completely originates from orbital currents in the system (Landau diamagnetism), and show it to be a small correction to the speed of light. In the second half of the paper, we extend these calculations to a topological Kondo insulator, introducing valence fluctuations to allow a continuous passage through the topological quantum critical point where band inversion occurs. We calculate the dielectric response near the band inversion and recover the established logarithmic Dirac diamagnetic singularity in the same quasiparticle description.",
-      "categories": [
-        "cond-mat.str-el"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44392",
-      "title": "Lectures on Orthogonal Polynomials for Quantum Complexity",
-      "authors": [
-        "Jeff Murugan"
-      ],
-      "abstract": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth. The first lecture develops the algebraic and analytic theory of orthogonal polynomials, including their construction from positive measures, three-tern recurrence relations, and interlacing of zeros, culminating in the Christoffel-Darboux identity. The second lecture then builds on this to explore the connections with functional analysis and spectral theory. Particular attention is paid to the existence and uniqueness of orthogonality measures and the role of self-adjointness in spectral reconstruction. Finally, in an extensive third lecture, we develop the machinery of the Riemann-Hilbert problem and associated nonlinear steepest descent method to extract the asymptotic of orthogonal polynomials. Together these topics establish a mathematical framework for understanding the spectral structures underlying Krylov complexity and provide a foundation for more advanced analytical approaches to quantum dynamics. The lectures are intended for advanced undergraduates, graduate students and researchers in theoretical and mathematical physics, assuming familiarity with undergraduate linear algebra, quantum mechanics and elementary complex analysis, but no prior knowledge of orthogonal polynomial theory. Even though they are organised as three lectures, this should be understood in a Arkani-Hamed sense in that they would probably form the basis for a fifteen-lecture short course.",
-      "categories": [
-        "hep-th",
-        "cond-mat.str-el",
-        "math-ph",
-        "math.SP"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44309",
-      "title": "Spin-orbit coupling, stacking and disorder in kagome Dirac spin liquid candidates: tests in herbertsmithite, yttrium bromide and Zn-barlowite",
-      "authors": [
-        "Yasir Iqbal"
-      ],
-      "abstract": "Power-law specific heats and neutron continua underpin many spin-liquid candidates, but whether such data single out the kagome Dirac spin liquid depends, as we show, on crystal symmetry. Because spin-orbit coupling ties every lattice rotation to a spin rotation, it reaches only a few operators of the Dirac theory, as do stacking and disorder. These operators confine the clean liquid's low-energy weight to $Γ$ and $M$ and leave it a single allowed spinon mass, a quantum spin Hall mass, which on a fixed mean-field state a weak field closes only along c. Stacking preserves both constraints unless this mass is small, since at illustrative tunneling amplitudes it gaps each plane before the planes order. In YCu$_3$(OH)$_6$Br$_2$[Br$_x$(OH)$_{1-x}$], conical neutron continua and a field-induced linear specific heat have been read as Dirac spinons. Yet the neutron weight lies on six momenta where the clean liquid has none and disordered free spinons form no peaks, and the linear term, 7-15 times below the free-Dirac value, leaves only a small part of the spectral weight Dirac-like. Nor does field direction decide the mass, since one crystal shows the same specific heat for both directions within 2-3%, which alone excludes no mass, while nanocalorimetry finds an in-plane excess, opposite to the c-axis term it predicts. Neither signature therefore requires Dirac spinons. The nearest alternative, a Y-kapellasite antiferromagnet, reproduces the relative peak intensities but gives too little specific heat and, at face value, too weak a first-zone peak, so the ground state remains unidentified. In herbertsmithite the mass at its ESR value makes the in-plane oxygen Knight shift flatter in temperature than measured, while free spinons with interlayer Cu or kagome Zn miss the gapless response. Nuclear relaxation in both field directions would test this mass directly in either material.",
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.mtrl-sci"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45656",
-      "title": "Statistical Mechanics of Guided Reasoning",
-      "authors": [
-        "Cheng Shi",
-        "Liming Pan",
-        "Ivan Dokmanić"
-      ],
-      "abstract": "How does the success rate of a language model on reasoning tasks depend on the length of a correct hint? One would expect it to increase, but recent experiments show that the dependence is not monotonic. Indeed, here we show that in both autoregressive and diffusion models the success rate as the hint grows longer can sharply rise, then sharply drop, and then gradually recover. We then develop a spin-glass theory of this phenomenon. We propose a teacher-student variant of the Hopfield model of associative memory in which the student can arrive at the same answers as the teacher but via different reasoning routes modeled as random perturbations. We use the replica method to derive the precise phase diagram of this model and compute the mean success rate as a function of hint length. The resulting curves faithfully reproduce the characteristic shape observed in large language models. In particular, we show that the sharp rise and drop occur at two successive first-order phase transitions of our model, from the glass phase to the retrieval phase and back to glass. The gradual recovery corresponds to a continuous transition to a third, hint-following phase. Our theoretical model also suggests a strategy to select problems for post-training. We show that it is more effective to post-train on questions where the model repeatedly gives the same wrong answer than on those where it scatters over many wrong answers. For all three language models we experimented with, this advantage carries over to new problems that share a reasoning step with those used for training.",
-      "categories": [
-        "cond-mat.dis-nn",
-        "cond-mat.stat-mech",
-        "cs.LG"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45546",
-      "title": "Positive pressure after the Shannon entropy density vanishes in a coalescing system",
-      "authors": [
-        "Frédéric Lechenault"
-      ],
-      "abstract": "A uniform sample of a coalescing system can miss the trajectories that determine its pressure. We prove this for $2^L$ residues of the shortened $3x+1$ map driven by common binary digits. After $L+\\lfloorτL\\rfloor$ steps the Shannon entropy per initial bit of the affine classes vanishes at and above $τ_c=\\log 3/\\log(4/3)$, while exponentially many classes survive for $τ<2τ_c$. For $τ_c<τ<2τ_c$, every fixed $α>0$ and window of length $\\lfloorαL\\rfloor$ give zero limiting pressure at sufficiently small positive inverse temperature and positive lower limiting pressure at sufficiently large inverse temperature. In the latter regime we identify, before observation, classes of exponentially small total uniform mass that carry asymptotically all the Gibbs weight. Their trajectories have kept their width above one throughout the common preparation. Deleting all classes below a suitable uniform mass threshold and normalizing the survivors leaves a pressure tending to zero. We obtain explicit bounds by preserving the disorder law during a change of measure and exploiting a constraint on two consecutive parities. At $(α,β)=(0.215,0.8)$ positivity holds through $τ=4.595$ and the pressure vanishes from $τ=7.43$ onward.",
-      "categories": [
-        "cond-mat.stat-mech",
-        "cond-mat.dis-nn",
-        "math-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45545",
-      "title": "How coalescence arrests pressure growth in a random energy ensemble",
-      "authors": [
-        "Frédéric Lechenault"
-      ],
-      "abstract": "How much pressure can an extra block of disorder generate after trajectories have begun to merge? We compare two ensembles with exactly the same initial degeneracies and single-trajectory score distributions. In one, independent coin tosses drive each distinct initial class. In the other, the shortened $3x+1$ map reads the same binary digits on every trajectory. At fixed positive inverse temperature the annealed pressure grows linearly with the horizon ratio, the independent quenched pressure grows as its square root, and the shared-disorder pressure gains asymptotically nothing between any two fixed horizons beyond a sufficient scale. We determine unconditionally the limiting multiplicity spectrum and the three-regime one-step replica-symmetry-breaking (1-RSB) pressure of the independent model. The singular point $m_*$ of the spectrum also selects the weight in a Lyapunov bound balancing the entropy cost of atypical trajectories against geometric contraction. This bound forces the number of surviving affine classes to become subexponential in $L$ by $γ=τ_{\\mathrm{ext}}\\simeq 27.89$. Beyond this horizon, finite-size pressure differences between any two fixed horizons vanish as $L$ grows, and the instantaneous Gibbs parity becomes fully polarized in time average. For every fixed inverse temperature $β>0$, we give an explicit continuous sufficient horizon $γ_{\\mathrm{sep}}(β)$ for strict separation from the independent REM, which approaches $γ_c=\\log 3/\\log(4/3)\\simeq 3.82$ as $β\\downarrow 0$.",
-      "categories": [
-        "cond-mat.dis-nn",
-        "cond-mat.stat-mech",
-        "math-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45492",
-      "title": "Long-lived many-body first-detection statistics from Stark localization",
-      "authors": [
-        "Aldo Coraggio",
-        "Giovanni Di Fresco",
-        "Gabriele Perfetto",
-        "Andrea Gambassi"
-      ],
-      "abstract": "The probability of detecting a quantum system in its initial state for the first time in a sequence of stroboscopic measurements is a fundamental quantity in quantum many-body physics and for search processes. It characterizes the degree of recurrence of the quantum dynamics and, consequently, the ability of a system to explore its Hilbert space. In generic ergodic many-body systems, memory of the initial state is rapidly lost, the dynamics is transient, and this first-return detection probability quickly takes prohibitively small values. Here we show that Stark localization, on the contrary, leads to recurrence and enhanced first detection probability at long times as the number of particles in the system increases. To this aim, we consider a chain of fermions in a linear potential subject to stroboscopic measurements that probe the first return of the fermions to their initial state. The many-body enhancement of the corresponding detection probability originates from the fact that the initial state is quasi-dark to measurement for all times that are not commensurate with the Stark localization period. As a consequence, negative outcomes away from integer multiples of this period require negligible post-selection, a feature that can be exploited for the efficient preparation of coherent many-body states.",
-      "categories": [
-        "cond-mat.stat-mech",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45418",
-      "title": "Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit",
-      "authors": [
-        "Ming-Rui Li",
-        "Shi-Xin Zhang",
-        "Shuo Liu"
-      ],
-      "abstract": "With perfect readout, measuring more qubits can reduce the classical communication needed to recover a Bell pair. We study a planar surface code entangled with a reference qubit. Alice receives the outcomes of one round of random destructive $X$ measurements at publicly known locations, and Bob retains the unmeasured qubits. We assume independent noise for which the full record permits reliable phase decoding but Bob's qubits alone do not. Bob's mean success probability for spin decoding sets a ceiling on the Bell fidelity. For any fixed target $F_*>1/2$ that stays a constant margin below this ceiling, we prove that the minimum worst-case cost is $Θ(n\\ln(2+n))$ bits with or without feedback, where $n$ is the effective span of the code. As the measurement rate $1/2-ζ$ approaches percolation, frustration across multiple length scales suppresses Bob's unassisted phase-noise tolerance to $Θ(ζ/\\ln(1/ζ))$. With perfect readout, however, one parity bit conveys the exact relative sign across a long measured path. On an unrotated square of code distance $H$, these paths reduce $n$ from order $H$ at fixed subcritical rates in this regime to unity at percolation. In the absence of spin flips, the cost for any fixed $1/2<F_*<3/4$ then drops from $Θ(H\\ln H)$ bits to $Θ(1)$. Yet the same paths destroy entanglement when they connect the logical-$X$ boundaries, so increasing the measurement rate can reverse the preferred orientation of a rectangular patch.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45311",
-      "title": "Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble",
-      "authors": [
-        "Chen-Huan Wu"
-      ],
-      "abstract": "We introduce a gauge-invariant return diagnostic for a one-dimensional random ensemble of chiral-current flavours. Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \\(\\mathcal R_{\\rm c}=(I-P+Π)^{-1}-Π\\). For the power-law profile \\(w(r)=[1+(r/b)^{2α}]^{-1}\\), the integrated connected return stays bounded for \\(1/2<α<1\\), grows as \\(\\ln M\\) at \\(α=1\\), and grows as a power of \\(M\\) for \\(α>1\\). Direct diagonalization independently shows a flow from Gaussian-unitary level statistics and extended eigenvectors toward Poisson statistics and localization. A coherent Krylov resolvent detects loop phases discarded by the intensity kernel, and the time-averaged local quantum return gives the mean inverse participation ratio. We also relate the kernel's relaxation spectrum to a Markov reference for slow-drive Fisher information. For a weak, gauge-invariant density interaction, we derive an antisymmetrized orbital overlap tensor and show that its disjoint pair-transfer matrix elements set the initial slopes of the corresponding four-point Wick residuals. A four-mode benchmark separates phase-insensitive convolution non-Gaussianity from stabilizer purity in a fixed occupation frame. In the one-particle sector the ensemble-averaged stabilizer purity is \\(6\\E[I_2^2]-5\\E[I_4]\\). The second moment of the intensity resolvent starts to diverge at \\(α=3/4\\), within the extended regime.",
-      "categories": [
-        "cond-mat.stat-mech",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45265",
-      "title": "Statistical Mechanics of Supramolecular Chirality: The Collective Origin of Slow Dynamics",
-      "authors": [
-        "Biman Bagchi"
-      ],
-      "abstract": "Chirality develops over weeks in some supramolecular assemblies. In benzene-1,3,5-tricarboxamide polymers, circular dichroism nearly doubles over four weeks, while the helical wave number increases by only $7\\%$ and molecular exchange slows. We develop a statistical-mechanical theory coupling local chiral packing to orientational twist, the spatial rotation of the mean molecular orientation, distinct from the backbone twist of individual polymers. This coupling reduces the collective restoring force, producing critical slowing down despite finite uncoupled relaxation times. The theory also describes spontaneous chiral ordering and enhanced chiral susceptibility. Assuming quasi-equilibrium and circular dichroism proportional to chiral order, aging data imply a $1.9$-fold increase in the ratio of twist stiffness to chiral coupling. Polyacetylene experiments indicate amplification factors of order $10^3$. Absolute relaxation times remain unexplained.",
-      "categories": [
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45188",
-      "title": "Complex Nature of Time-like Entanglement Entropy",
-      "authors": [
-        "Shu Ichikawa",
-        "Tadashi Takayanagi",
-        "Seiya Tanaka",
-        "Kenya Tasuki"
-      ],
-      "abstract": "We clarify the quantum-information-theoretic meaning of the complex-valued time-like entanglement entropy (TEE). For a subsystem $A$ at two times related by a unitary evolution, we prove that the imaginary part of TEE is bounded by the geometric mean of the initial and final entanglement negativities. This bound is saturated when the unitary is local, implying that the imaginary part of TEE measures causal influence in the presence of quantum entanglement between $A$ and its complement $B$. Local quenches in the 2d free scalar CFT reproduce this behavior via a quasiparticle picture.",
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45162",
-      "title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
-      "authors": [
-        "Zechuan Zheng"
-      ],
-      "abstract": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45157",
-      "title": "Persistence-controlled giant diffusion of active particles",
-      "authors": [
-        "Jérémy Vachier"
-      ],
-      "abstract": "We study the long-time drift and diffusion of an active Ornstein-Uhlenbeck particle in a tilted periodic potential, in one, two and three dimensions. Using multiple scale analysis and homogenization, we obtain the drift velocity and the effective diffusion tensor. Three scenarios arise, set by the persistence time $τ_a$ of the active force relative to the relaxation time $τ_λ$ in a potential well. For $τ_a\\llτ_λ$, the active force acts as an additional white noise. For $τ_a\\simτ_λ$, the drift velocity and the effective diffusion tensor follow from two linear cell problems in position and active noise, which we solve numerically. For $τ_a\\ggτ_λ$, the active force acts as a slowly switching tilt, and the effective diffusion coefficient gains a contribution that grows linearly with $τ_a$. At fixed active velocity, the persistence thus controls the giant enhancement of diffusion near the critical tilt. A short persistence leaves it almost unchanged, whereas a long persistence raises its maximum by one to two orders of magnitude, the more so the weaker the thermal noise. Most of this rise reflects the active diffusion coefficient, which grows linearly with $τ_a$. In two and three dimensions at weak thermal noise, the diffusion perpendicular to the tilt is caused by the active force alone. Langevin simulations in one, two and three dimensions agree with the theory.",
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45133",
-      "title": "Leveraging time-independent density functional theory for spectroscopic calculations. Application to highly compressed hot titanium plasmas at Mott transitions",
-      "authors": [
-        "M. W. C. Dharma-wardana"
-      ],
-      "abstract": "Density functional theory (DFT) solves the many-particle problem efficiently to provide accurate total energies and densities while sacrificing excitation spectra. We seek to leverage DFT calculations for plasma spectroscopy without invoking time-dependent formulations which are difficult to implement for highly-compressed hot ultrafast matter. A self-interaction-corrected transition-state formulation inclusive of electron-hole relaxation is implemented for leveraging \\textit{thermodynamic} average-atom models such as the neutral-pseudo-atom (NPA) model for \\textit{spectroscopy}. Both numerical Kohn--Sham orbitals and an NPA-fitted hydrogenic semi-analytic benchmark are studied, achieving $0.01\\%$--$0.03\\%$ agreement across H-like, He-like, and Li-like 10 to 13$\\times$ compressed Ti plasmas for electron temperatures $T_e$ in the keV range (10 to 30 million Kelvin) and ion temperatures $T_i \\sim 20$~eV. Line broadening is evaluated via multi-ion quantum partial-wave $T$-matrix scattering via the NPA-generated ion-ion structure factor, revealing a $20$\\% to $33$\\% line-width narrowing from attenuated small-angle forward scattering. The interactions of emitter and perturber core levels are treated via multi-center Slater--Koster $σ$--$π$ tight-binding inside the first coordination shell. Spectroscopic signatures of the incipient \\textit{Mott transition}---bonding-antibonding sub-band splitting, broadening by diagonal (Anderson) and off-diagonal (Lifshitz) disorder and enhanced phase-shift broadening---are illustrated for titanium plasmas in the ultra-fast dense-matter regime ($T_e \\gg T_i$).",
-      "categories": [
-        "physics.plasm-ph",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.45050",
-      "title": "Modeling cellular transport as a non-conservative directed search process with stochastic resetting",
-      "authors": [
-        "José Giral-Barajas",
-        "Samantha Linn",
-        "Paul C. Bressloff"
-      ],
-      "abstract": "There is growing interest in non-conservative stochastic search processes in which searchers are continuously introduced to and removed from a search domain. One characteristic feature of non-conservative search is that its stationary target arrivals follow a homogeneous Poisson process with intensity equal to the stationary target flux. Here we model certain types of cellular transport as non-conservative directed search (NCDS) with stochastic resetting. Examples include cytoneme-mediated morphogen transport during embryonic development and motor-driven vesicle transport to synaptic targets in neuronal axons and dendrites. We develop the theory using ballistic transport along a pair of branches radiating from a common node, with a target at the distal end of one branch and the other branch taken to be semi-infinite. Searchers are inserted into the node at rate $λ$, degraded at rate $μ$, and reset to the node at rate $r$ possibly with resetting delays. We calculate the stationary target inter-arrival statistics in terms of the first-passage time density of single-particle search. Comparing NCDS to sequential search-and-capture (SSAC), wherein a single particle resets upon finding the target and searches anew, we show how mean NCDS inter-arrival times remain finite in the limit $r\\rightarrow 0$ even though those of SSAC blow up. We also characterize the parameter regimes in which NCDS outpaces SSAC. Finally, we use NCDS to model cytoneme-mediated transport and find that its predictions agree with experimental data. Altogether our results underscore the substantial influence of particle non-conservation on target search times with stochastic resetting.",
-      "categories": [
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44921",
-      "title": "Typicality of non-integrability in spin systems",
-      "authors": [
-        "Wojciech De Roeck",
-        "Amirali Hannani",
-        "Ravish Mehta"
-      ],
-      "abstract": "It is widely believed that generic quantum many-body systems have no nontrivial conserved quantities. We prove a version of this conjecture for translation-invariant spin systems, considering conserved quantities that are local observables or sums of translates of strictly local observables. Our main result is that if a real-analytic family of finite-range Hamiltonians contains a single member without nontrivial conserved quantities, then almost every member has this property. Combined with recent results of Shiraishi and others, this establishes non-integrability for almost all translation-invariant spin-$1/2$ chains of arbitrary fixed finite interaction range. We obtain an analogous result for finite-depth quantum circuits, exploiting an explicit example based on a fractal Clifford cellular automaton.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44857",
-      "title": "A Generalized Rouse Model for Semiflexible Gaussian Chains with Nonreciprocal Interactions",
-      "authors": [
-        "Tian Wen-de"
-      ],
-      "abstract": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain. We develop a statistical theory of semiflexible Gaussian polymers to determine how nonreciprocal interactions modify these relations and affect translational diffusion. The theory distinguishes two effects of nonreciprocity: irreversible motion in conformation space and the generation of a net force by internal deformations. We show that conformational memory remains directly related to static mechanical response even when equilibrium fluctuation-response relations break down. Enhanced diffusion depends on both the magnitude and persistence of net force fluctuations and can be determined from the translational response to a suitably distributed external force. Consequently, polymers with identical conformational statistics can diffuse at different rates.",
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.stat-mech",
-        "physics.bio-ph",
-        "physics.chem-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44845",
-      "title": "Multiple Cell Upset Statistics in Nanoscale Digital Circuits: Information Entropy Approach",
-      "authors": [
-        "G. I. Zebrev"
-      ],
-      "abstract": "The problem of the distribution of multiple single-event upsets (MCUs) by multiplicity in nanoscale digital circuits is discussed. A general statistical approach for the physically grounded derivation of such distributions is proposed. Comparisons with experimental data are presented.",
-      "categories": [
-        "physics.app-ph",
         "cond-mat.mes-hall",
-        "cond-mat.stat-mech",
-        "hep-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44831",
-      "title": "Critical Amplification of Viscoelastic Response near Yielding in Amorphous Solids: A Single-Mode Origin",
-      "authors": [
-        "Fumiaki Nakai",
-        "Michio Otsuki"
-      ],
-      "abstract": "Amorphous solids can lose mechanical stability as a single vibrational mode softens. How does this microscopic change affect macroscopic viscoelasticity? We simulate frictionless particle packings under small oscillatory stresses. As yielding approaches, the strain amplitude and phase lag increase at low frequencies, and the peak in loss compliance shifts to lower frequencies. We observe these changes under shear in different directions and under compression. We establish the critical scaling of these responses and identify a single slow relaxation mode as their common microscopic origin.",
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.dis-nn",
-        "cond-mat.mtrl-sci",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44720",
-      "title": "Chirality Induced Asymmetry in Non-Abelian Spin Transport",
-      "authors": [
-        "Cong Fu",
-        "Jincan Chen",
-        "Fei Liu",
-        "Shanhe Su"
-      ],
-      "abstract": "Chiral interactions can favor directional transport while conserving noncommuting charges, but how this directional bias constrains transfer fluctuations remains unclear. We establish a thermodynamic uncertainty relation for measured charge transfers in chiral systems, incorporating both a non-Abelian readout correction and a transition-asymmetry contribution. We identify chirality as a mechanism that breaks the transpose symmetry of the transition matrix, giving rise to an asymmetry correction beyond the exchange entropy. For noncommuting charges, local measurements can introduce an additional readout correction despite exact conservation of every total charge. These two contributions capture distinct effects of directional dynamics and measurement geometry, and each can be necessary for the validity of the uncertainty relation. Our results connect chiral nonreciprocity and non-Abelian measurement effects within a unified constraint on quantum transport precision.",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44657",
-      "title": "On the theory of relaxation processes in low-temperature gases interacting with radiation (photons)",
-      "authors": [
-        "M. S. Bulakhov",
-        "A. S. Peletminskii",
-        "P. P. Kostrobii",
-        "I. A. Ryzha",
-        "Yu. V. Slyusarenko"
-      ],
-      "abstract": "A coupled system of kinetic equations for hydrogen-like excited atoms of a quantum gas and photons interacting with them is derived. For the derivation, we employ the method of reduced description of irreversible processes pioneered by M. M. Bogoliubov and S. V. Peletminskii. For clarity and convenience of physical analysis, the obtained system of equations is reduced to a coupled system of evolution equations for a spatially homogeneous and isotropic medium formed by hydrogen-like atoms interacting with radiation - photons. An expression is obtained for the relaxation time of the photonic subsystem, which is related to the processes of photon absorption and reemission by the gas atoms. Considerations regarding the influence of photon-atom scattering and atom-atom scattering on the system's relaxation times are presented. Directions for studying the dispersion laws of elementary excitations that may exist in the system under consideration are discussed.",
-      "categories": [
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44637",
-      "title": "Emergent Repulsion between Run-and-Tumble Particles in One-dimension",
-      "authors": [
-        "Ritwick Sarkar",
-        "Suchismita Banerjee",
-        "Urna Basu"
-      ],
-      "abstract": "We study the dynamics of two attractively coupled Run-and-Tumble particles (RTP) moving in one dimension with different self-propulsion speeds. The emergent interaction between the particles is characterized through the stationary fluctuations of their separation. For harmonic coupling, we obtain the exact stationary distribution and show that the disparity in self-propulsion speeds gives rise to an effective interaction that can be strikingly different from the underlying attractive potential. To elucidate the physical origin of this emergent interaction, we identify three limiting regimes determined by the relative magnitudes of the persistence times of the RTPs and the relaxation time associated with the harmonic coupling. We show that, in the strong-coupling regime, the difference in self-propulsion speeds leads to an emergent repulsion. Remarkably, this repulsion is characterized by an effective potential that is qualitatively distinct from the underlying harmonic potential, exhibiting a minimum at a finite interparticle separation. Finally, numerical simulations of a system with anharmonic coupling demonstrate the robustness of this emergent repulsion beyond the harmonic case.",
-      "categories": [
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44543",
-      "title": "Ground-state search MCMC methods incorporating parallel trials",
-      "authors": [
-        "Bruno Hideki Fukushima-Kimura",
-        "Akira Sakai"
-      ],
-      "abstract": "Parallel-trial Markov chain Monte Carlo methods, used in Ising machines for combinatorial optimization, evaluate spin flips across all vertices at each step to reduce the low-temperature stagnation of single-site simulated annealing. Two schemes of interest are the Digital Annealer (DA) algorithm, which proposes flips in parallel and updates at most one eligible spin per step, and the Stochastic Cellular Automata (SCA), which updates all spins simultaneously with flips penalized by pinning parameters. Within the Freidlin-Wentzell rare-transition framework, we analyze their equilibrium properties, virtual energy landscapes, and finite-horizon convergence under piecewise constant triangular cooling schedules. For an arbitrary Hamiltonian, we show that the DA algorithm has the same virtual energy and landscape difficulty as single-site Metropolis dynamics and attains the same optimal polynomial finite-horizon convergence exponent. We also derive an explicit expression for the DA invariant measure as a deformed Gibbs distribution, obtain the zero-temperature limit on the ground states, and establish a reversibility criterion. For Ising Hamiltonians, we show that the SCA deforms the virtual energy, characterize when its minimizers coincide with the ground states, and refine a coupling-based pinning condition that ensures zero-temperature ground-state concentration and optimal polynomial convergence rates under these schedules.",
-      "categories": [
-        "math.ST",
-        "cond-mat.stat-mech",
-        "math-ph",
-        "math.OC",
-        "math.PR"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44388",
-      "title": "Vanishing tension selects and chirality twists scalar active networks",
-      "authors": [
-        "Mintu Karmakar"
-      ],
-      "abstract": "A scalar theory of active phase separation was found to form filament networks that stop coarsening. We explain when and why. The line tension of a thin strand follows in closed form and is negative only if two active terms act together. Such strands buckle, move and thin until their tension nearly vanishes. This predicts their density without fitted parameters and agrees with networks grown from random states. A chiral current cannot move a strand at linear order, but turns all junctions the same way. Edges become S-shaped with one handedness, and strong chirality tears the network apart.",
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44371",
-      "title": "When crowding speeds up network recovery",
-      "authors": [
-        "Callie Reid",
-        "Malbor Asllani"
-      ],
-      "abstract": "Crowding can shorten the time a system takes to halve its distance from equilibrium while slowing its final approach. We study diffusion of a single conserved species on networks of finite-capacity sites. Starting from equilibrium, we add a small amount of mass at a single site. At the new equilibrium, each site holds a share of the added mass. Crowding can localize the fastest relaxation mode at the release site. Using the localization reduction, we estimate its decay rate and, when this mode dominates the local response, the time needed for the source to release half the mass it must redistribute. Whether rapid release accelerates collective recovery depends on where the mass goes. If neighboring sites receive more than their equilibrium shares, the additional mass must be redistributed again. By following this redistribution through at most three jumps, we derive a sufficient condition for a shorter recovery half-time than any dilute release can achieve. In 103 of 196 empirical networks, half occupancy reduces the minimum half-time by more than 5% relative to the dilute limit. In 95 of these, reaching 99.9% recovery takes more than 5% longer when the release site is held fixed at the half-occupancy optimum.",
-      "categories": [
-        "physics.soc-ph",
-        "cond-mat.stat-mech",
-        "nlin.AO"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44267",
-      "title": "Probing monitored quantum many-body dynamics through measurement records",
-      "authors": [
-        "Kazuki Yamamoto",
-        "Ryusuke Hamazaki"
-      ],
-      "abstract": "We review the statistics of measurement records as probes of monitored quantum many-body systems. In monitored open quantum systems, the measurement record itself carries information about the underlying many-body dynamics. In particular, recording the detection times and corresponding jump channels without postselecting quantum states provides access to the statistical properties of measurement records, which can then be systematically analyzed using theoretical frameworks for open quantum systems. We first introduce the basic framework of quantum trajectories and measurement records and summarize their relation to current fluctuations and large-deviation theory. We then review representative studies demonstrating how the statistics of measurement records provide insights into nonequilibrium many-body dynamics, ranging from transport and phase transitions to spatiotemporal correlations. We place particular emphasis on how measurement records from selected monitoring channels reveal spatiotemporal correlations through their fluctuations and waiting-time statistics, even when the unconditional steady state is featureless. Finally, we discuss experimental prospects and open questions, including the universality of the statistical properties of measurement records in quantum many-body systems. This topical review is intended as a guide to the statistics of measurement records as experimentally friendly, postselection-free diagnostics of monitored many-body dynamics.",
-      "categories": [
-        "cond-mat.stat-mech",
-        "cond-mat.quant-gas",
-        "quant-ph"
-      ]
-    },
-    {
-      "arxiv_id": "2612.44216",
-      "title": "Thermodynamic bounds on acceleration of self-averaging in Markov jump processes",
-      "authors": [
-        "Yoh Maekawa",
-        "Sosuke Ito"
-      ],
-      "abstract": "We discuss thermodynamic trade-off relations between the acceleration of self-averaging and its thermodynamic cost in Markov jump processes. In fluctuating systems, the correlation time of an observable quantifies how fast its time average converges to the ensemble average, a phenomenon known as self-averaging. Breaking detailed balance can accelerate self-averaging, but its thermodynamic cost in Markov jump processes has remained unclear. In this paper, we derive a variational formula for the correlation time in Markov jump processes, which holds without requiring detailed balance or diagonalizability of the rate matrix. Using this formula, we show that breaking detailed balance never increases the correlation time of any observable compared with a reference equilibrium system that has the same steady-state distribution and the same diffusivity for every observable. We further show that any strict acceleration requires positive entropy production, which is a standard measure of thermodynamic cost. The reduction of correlation time is bounded from above by the entropy production over the correlation time multiplied by a kinetic coefficient determined solely by the reference equilibrium system. Finally, we derive a lower bound on the entropy production rate that can be estimated from experimentally accessible fluctuations of observables in the long-time limit.",
-      "categories": [
-        "cond-mat.stat-mech"
+        "cond-mat.str-el"
       ]
     },
     {
@@ -939,6 +392,18 @@
       ]
     },
     {
+      "arxiv_id": "2612.47278",
+      "title": "Collisions of Lee-Yang zeros in the Ising antiferromagnet on coupled chains",
+      "authors": [
+        "Chon-Fai Kam"
+      ],
+      "abstract": "Heilmann and Lieb showed that the Lee-Yang zeros of an Ising antiferromagnet are real and negative at sufficiently high temperature if the lattice has a Hamilton walk. We study what happens to these zeros at lower temperature on a lattice of $L$ coupled closed chains, each with an even number $N$ of sites. A real zero can leave the real axis only after it has collided with a second one. We show that collisions occur at a positive temperature whenever $L\\ge2$ and $N\\ge4$, in contrast to the single chain and to the ferromagnet, where the zeros never meet. For two chains we find the lowest temperature above which all zeros are real whatever the length, so that the total magnetization is distributed like that of independent spins. This temperature is given by $k_BT^*=4|J|/\\ln2$, where $J$ is the coupling constant, and the highest collision temperature tends to $T^*$ as the chains become long. At $T^*$ the transfer matrix has an exceptional point, and the value of $T^*$ can be understood as a balance between the Néel state and the state polarized by the field. When the number $L$ of chains increases, the highest collision temperature of long chains grows at least like $L/\\ln L$. The temperature above which all zeros are real is therefore not bounded as the number of chains grows. The proof of this bound compares two values of the field at which the spectrum of the transfer matrix can be computed.",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
       "arxiv_id": "2612.47184",
       "title": "Predictive Information Beyond Output Statistics",
       "authors": [
@@ -1154,6 +619,20 @@
       ]
     },
     {
+      "arxiv_id": "2612.46267",
+      "title": "Rate, class, and a pinned token: an exact stability threshold in the attention flow",
+      "authors": [
+        "Ron Yellin Bergovoy",
+        "Yaniv David",
+        "Doron Gower"
+      ],
+      "abstract": "In the particle model of a transformer with an identity value map, tokens on a sphere are pulled toward their attention-weighted average and, in three or more dimensions, every clustered state except a single cluster is unstable; sharper attention only lengthens its life. We add the smallest structure that changes this: a pinned token, which pulls and is not pulled. For two opposite labels, each held by $m$ pinned tokens and carrying $n$ free ones, the label-keeping state is stable exactly when $\\tanhβ>n/(n+m)$, with $β$ the sharpness (inverse temperature) of attention; with no pinned token the threshold is infinite. Below it, opposite labels lose the state by a subcritical pitchfork and labels at an angle by a saddle-node: no resting point is left, yet the flow lingers for a time that grows as $(β_c-β)^{-1/2}$. The threshold $β_c$ is given at every angle $θ$ between the labels: it grows as $θ^{-2}$ for close labels and rises as $(π-θ)^{2/3}$ near opposite ones. A value map that prefers another direction raises the threshold and can remove it; for labels at an angle to the map's directions there is, in the case computed, a best sharpness, beyond which a weaker value map loses the label. Under the causal mask the pull acts one way and each token is a pinned token for those after it: for opposite labels the threshold is at most that of half the free tokens, and the labels are reached from far more random starts. Without the mask a random start reaches them only well above the threshold, at a sharpness that follows an empirical power law in the dimension and the counts. A slowly moving pinned token gives a long lifetime, not a stable state. Every prediction was fixed before its check; failed ones are reported. Two results without pinned tokens: the exact lifetime of two clusters at an angle, and the spectrum of $k$ equal clusters on a regular simplex.",
+      "categories": [
+        "cs.LG",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
       "arxiv_id": "2612.46227",
       "title": "Critical behaviour of branching and annihilating random walks under turbulent advection: a functional renormalization group study",
       "authors": [
@@ -1281,6 +760,815 @@
         "quant-ph",
         "cond-mat.stat-mech",
         "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49146",
+      "title": "Agentic exploration of topological quantum matter",
+      "authors": [
+        "Qicheng Tang",
+        "Liangdong Hu",
+        "Naixu Guo",
+        "Wei Zhu",
+        "Jiaqi Cai"
+      ],
+      "abstract": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.",
+      "categories": [
+        "cond-mat.str-el",
+        "math-ph",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49127",
+      "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
+      "authors": [
+        "Hao Song"
+      ],
+      "abstract": "Under what conditions can a finite-depth local unitary (FDLU) circuit convert a translation-invariant topological Calderbank-Shor-Steane (CSS) code on cyclic $\\mathbb Z_N$ qudits into decoupled toric codes? We prove that whenever a stable decomposition exists, one can be chosen in which all circuit rounds and all toric factors preserve translations after a common finite coarse graining. Neither the original circuit nor the toric factors need be periodic. Such a decomposition exists if and only if every excitation layer in one Pauli sector is finite. A prescribed unit cell admits a translation-preserving decomposition precisely when its translations fix every excitation type and the integral excitation profile in one sector splits. We test this condition by comparing logical groups on two tori. Once translations fix all excitation types, we also determine the minimum universal cell volume for every $N$. More generally, matching integral profiles in one sector suffice for stable translation-invariant FDLU equivalence via on-site basis permutations and local modular additions. Yet the converse fails: a translation-preserving FDLU connects two six-dimensional qubit codes whose integral profiles differ even when both sectors are combined.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49061",
+      "title": "Stability from symmetry breaking in critical spin liquids",
+      "authors": [
+        "Yunchao Zhang"
+      ],
+      "abstract": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared. The mechanism arises because symmetry breaking can shift how the residual microscopic symmetries act on the infrared degrees of freedom. In a honeycomb lattice Dirac spin liquid, we demonstrate that breaking lattice rotation can lead to a spatial background coupling to the spatial component of the topological current and continuously unpins monopole crystal momenta without moving the Dirac nodes, allowing translations to forbid a previously permitted relevant perturbation. This leads to a family of symmetry embeddings consistent with 't Hooft anomaly matching. At generic incommensurate momenta, translations forbid all flux-changing perturbations, enforcing an exact emergent $U(1)_{\\mathrm{top}}$ monopole charge symmetry in the infrared. We illustrate an obstruction to this mechanism in the conventional square lattice staggered-flux Dirac spin liquid. Our results establish a route to protecting critical quantum matter through continuously tuning microscopic symmetry.",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49059",
+      "title": "Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets",
+      "authors": [
+        "Yunchao Zhang"
+      ],
+      "abstract": "The presence of a projective symmetry charge in a unit cell obstructs the realization of a featureless ground state in crystalline systems due to the presence of a Lieb-Schultz-Mattis-Oshikawa-Hastings anomaly. What replaces the projective charge per unit cell in a quantum magnet without translation symmetry? We develop a microscopic framework for studying such anomalies in general quasicrystalline systems. The distribution of on-site projective representations of a global symmetry $G$ defines a pattern-equivariant cohomological obstruction $[q]\\in\\check H^d(Ω;H^2(G,U(1)))$, where $Ω$ is the continuous hull of a quasicrystal. In one dimension, for any given quasicrystalline system, $[q]=0$ is necessary and sufficient for symmetric gappability and the existence of a Hamiltonian with a featureless ground state. For $[q]\\ne 0$, we show that the ground state must have gapless excitations or degenerate gapped vacua. In higher dimensions, $[q]=0$ is sufficient for a featureless ground state. Within a certain family of generalized valence bond states, a nonzero $[q]$ forces ground-state degeneracy on some member of the hull. Even when an individual quasicrystalline system has a featureless ground state of this type, that realization is inherently unstable.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.dis-nn",
+        "math-ph",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49005",
+      "title": "A Lattice Representation of the Laughlin Liquid",
+      "authors": [
+        "Carolina Paiva",
+        "Raquel Queiroz"
+      ],
+      "abstract": "We construct the $ν=1/3$ Laughlin ground space on a torus from the first Haldane pseudopotential $V_1$, without assuming a trial wavefunction. For this, we construct a minimal triangular lattice and enlarge its unit cell to enclose three flux quanta, so that it contains one electron on average. At each site an electron may occupy any of three projected cell natural orbitals with angular momentum $m=0,1,2$, which we call \\emph{bubbles}. Bubbles in different cells overlap, because the nonzero Chern number forbids an orthonormal basis of exponentially localized orbitals. In the Laughlin state, their relative occupations become highly correlated. Remarkably, these correlations take the form of local and global rules determined by $V_1$ and the single-particle orbital overlaps. We find that, in the lattice, an electron in the $m=0$ bubble excludes both $m=1$ and $m=2$ occupations on the same site, but $m=1$ and $m=2$ can be occupied together. With one site per electron, these two local rules leave exponentially many states. However, $V_1$ also requires pair amplitudes to cancel coherently across the lattice. Together, these conditions enforce a cubic zero wherever two electrons meet and leave only the three Laughlin states, which are thus the exact zero modes of a frustration-free lattice Hamiltonian. In this representation, the Laughlin state can be interpreted as a \\emph{bubbling liquid}, in which each site fluctuates among five orbital occupations: it can be empty (a holon), singly occupied in any of the three bubbles, or doubly occupied (a doublon), in a fully correlated manner which leaves the density uniform. Analogous pair constraints can be obtained from the single-particle wavefunctions even beyond the lowest Landau level, such as in Chern bands.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48974",
+      "title": "Fermi liquid conductivity with vertex corrections for cuprate-like metals",
+      "authors": [
+        "George Kastrinakis"
+      ],
+      "abstract": "In the Fermi liquid regime, we calculate the conductivity of cuprate-like metals in 2D with vertex corrections for finite temperature $T$. We include the Aslamazov-Larkin terms and weak disorder. The electron-electron interaction is energy-dependent and peaked at the four points $Q=(\\pm d,\\pm d)$, $d=π/2 - π$. We consider two forms of it, $V_A$, a sum of four Lorentzian peaks, and $V_B$, a single periodic term. The quasi-particle scattering rate goes like $T^p$, $p=1 - 2$. We present a formal solution for the current vertex equation, and three different approximate algebraic solutions of it, which we call 1, 2, and 3. We show that the resistivity varies like $T^n$, with $n = p + δn$, both via algebraic analysis and through numerical calculations. We elaborate on $δn$, and present concrete cases with $|δn|/p \\leq 0.05$ for the average of $n$ over $\\ln(T)$, and $|δn|/p \\leq 0.06$ for its average over $T$. The exact numerical solution of the vertex equation is the reference for all results. Solution 3 is the most accurate among the approximate algebraic forms for the conductivity at $d \\geq 0.85 π$ and hole doping $p_h = 0.20, 0.30$.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48970",
+      "title": "Nonstabilizerness of the half-filled Hubbard chain",
+      "authors": [
+        "Jose Soto-Garcia",
+        "Nahual Sobrino"
+      ],
+      "abstract": "Fermionic Gaussian states can exhibit extensive nonstabilizerness, or magic, despite being efficiently simulable on a classical computer. We investigate the interplay between fermionic non-Gaussianity and qubit magic, quantified by the Rényi-2 stabilizer entropy, in the ground state of the half-filled Hubbard chain. We show that strong repulsive interactions maximize non-Gaussianity while removing an extensive amount of magic. In the site-orbital basis, the noninteracting ground state has exactly the magic of two independent XX chains. As charge fluctuations are suppressed, the ground-state magic approaches that of a single antiferromagnetic Heisenberg chain, falling below half its noninteracting value. Combining exact Pauli summation with Pauli sampling of matrix product states, we find that the maximal interaction-induced increase in magic remains of order one on open chains and is consistent with logarithmic growth on rings up to $32$ sites. The interaction also redistributes the spectral weight among Pauli strings, with the magic capacity reaching a maximum at intermediate coupling. We derive an exact relation between the weight of Pauli strings that change the local occupation parity and the double occupancy. Our results demonstrate that the suppression of charge fluctuations can simultaneously maximize fermionic non-Gaussianity and substantially reduce qubit magic.",
+      "categories": [
+        "cond-mat.str-el",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48708",
+      "title": "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+      "authors": [
+        "Shubham Farswan",
+        "Kaushik Sen"
+      ],
+      "abstract": "Raman spectroscopy is an inelastic light-scattering technique that probes low-energy excitations, most prominently vibrations, in systems ranging from molecules and biological tissue to minerals and quantum materials. The frequencies (Raman shifts), linewidths, and intensities of these excitations, together with broad scattering continua, encode their energies, lifetimes, and couplings to other degrees of freedom. Tracking them as a function of external parameters, such as temperature, reveals how the excitations interact and how the system evolves across structural, electronic, and other phase transitions. Extracting this information quantitatively requires correcting for instrumental effects and modelling the intrinsic Raman response with physically motivated lineshapes. Here, we introduce RamanSuite, an open-source, GUI-based MATLAB application and library that combines spectral pre-processing, instrumental corrections, constrained multipeak fitting with uncertainty estimation, and analysis of temperature-dependent phonon lineshapes in a single workflow. It supports Lorentzian, Voigt, Fano, and damped-harmonic-oscillator lineshapes with configurable backgrounds, tracks modes across multiple spectra, and extracts peak positions, linewidths, and spectral weights as functions of temperature or another external variable. These trends can then be analysed with built-in phenomenological and critical-scaling models or with user-defined ones. RamanSuite thus provides a reproducible and extensible framework for quantitative Raman spectroscopy, from calibrated spectra to physically interpretable parameters.",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el",
+        "physics.data-an"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48684",
+      "title": "Dissipative fractonic gauge theories",
+      "authors": [
+        "Stephen Angus",
+        "Yuji Hirono",
+        "Genki Yoshimura"
+      ],
+      "abstract": "Systems with fractons exhibit restrictions on the mobility of charges. Gauge theories with such restrictions have been constructed using higher-form symmetries whose charges do not commute with spatial translations. So far, this approach has been developed for nondissipative systems. In this work, we extend it to include dissipation and thermal fluctuations using the Schwinger-Keldysh formalism. We illustrate the construction using gauge theories dual to Cosserat elasticity - a theory of elastic media supporting both acoustic phonons and local rotational modes - in two and three spatial dimensions. Applying the resulting Schwinger-Keldysh effective theory to bending waves along a screw dislocation in three dimensions, we calculate their dispersion and damping and show that resonant coupling to a gapped rotational mode can produce a second attenuation peak in addition to the one due to transverse sound.",
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48683",
+      "title": "Higher-Form Fermionic Symmetry-Protected Topological Phases: Lattice Models, Complete Classification, and Stacking Rules",
+      "authors": [
+        "Weizhen Jia",
+        "Xing-Yu Ren",
+        "Hao-Ran Zhang",
+        "Shuo Yang",
+        "Qing-Rui Wang",
+        "Zheng-Cheng Gu"
+      ],
+      "abstract": "In recent years, higher-form symmetry has become an important and intriguing subject in both condensed matter and high energy physics. We construct lattice models of interacting fermionic symmetry-protected topological phases with higher-form symmetry within the framework of fermionic symmetric local unitary transformations and classify their symmetry-dependent topological responses. We show that untwisted finite Abelian pure $k$-form symmetry supports no intrinsically fermionic phase through $k+4$ spacetime dimensions. For finite symmetry, the only intrinsically fermionic phases through $4+1$ dimensions occur for twisted 1-form symmetry in $3+1$ dimensions, where symmetry defects couple to fermion parity. Every nonzero twist supports a Majorana-chain decoration, and we determine precisely which twists also permit an independent complex-fermion decoration. We obtain the full stacking groups, including the nontrivial extensions between fermionic and bosonic layers. The obstruction equations, trivialization relations, and stacking formulas for 0-form FSPT phases carry over to cochains on the higher-form classifying spaces. For twisted $\\mathbb{Z}_2$ 1-form symmetry in $3+1$D, we construct a commuting-projector parent Hamiltonian for the Majorana root state that generates the $\\mathbb{Z}_{16}$ stacking group. Two copies of this state are equivalent to the complex-fermion root state, four copies to a bosonic root state, and sixteen copies to the trivial phase. Finally, for discrete $\\mathbb{Z}$ 1-form symmetry in $4+1$ dimensions, the cochain equations admit an additional integer layer obtained by decorating symmetry defects with $p+ip$ superconductors.",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48629",
+      "title": "Emergent phase from competing order-by-disorder mechanisms",
+      "authors": [
+        "Vishnu Pulloor Kuttanikkad",
+        "Pranay Patil",
+        "Rajesh Narayanan",
+        "Thomas Vojta",
+        "José A. Hoyos"
+      ],
+      "abstract": "Order-by-disorder denotes mechanisms by which thermal, quantum, or structural fluctuations stabilize a specific ordered state in a system that otherwise has many degenerate states. We report that the competition between two order-by-disorder mechanisms can induce a distinct ordered phase that differs from the phases selected by each mechanism individually. We demonstrate this phenomenon in the frustrated square-lattice $J_1$-$J_2$ XY model. Thermal order-by-disorder selects collinear states, whereas vacancies energetically favor anticollinear states. The competition between these mechanisms produces an intermediate phase between the collinear nematic and anticollinear spin-vorticity density wave phases. This vestigial phase features an oblique vector-chiral order that breaks a $\\mathbb{Z}_2 \\times \\mathbb{Z}_2$ symmetry and changes continuously with temperature. We study this phase via Monte Carlo simulations, supported by a renormalized mean-field theory, and we consider its stability against random field effects. We then discuss general conditions under which this phase can exist as well as applications to other classical and quantum many-particle systems.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48530",
+      "title": "Switchable one-way facilitation in a driven Shastry-Sutherland lattice",
+      "authors": [
+        "Fabio Salvati"
+      ],
+      "abstract": "Excitations in many-body systems can spread by facilitation, where one excitation enables the next. In most cases this works both ways. In the frustrated Shastry-Sutherland lattice spins pair into singlets, and a singlet is blind to a neighbor that couples equally to its two spins. This makes facilitation one-way: an excited pair can excite the pairs beside it, but not those beyond its ends. The rule is known, but it stays hidden, because a new excitation costs energy. Here we show theoretically that a periodic modulation of the couplings can supply this energy and turn the rule into real one-way facilitation. If the modulation is opposite on the two spins of a pair, the direction reverses. The same switch decides whether the drive can create excitations from nothing. As long as the two spins are coupled equally, it cannot, whatever its strength and frequency, and an empty lattice stays empty. Including dephasing and decay in an effective model, we find an absorbing-state phase transition between a regime where excitations die out and one where they survive. The reversed drive instead keeps creating excitations, and the transition is washed out. The lattice thus provides the direction, with no asymmetry added by hand, and the drive selects it everywhere at once, without control of individual bonds. This could be explored in artificial quantum platforms where the couplings can be chosen, such as fermionic atoms in optical tweezers.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48471",
+      "title": "Integer slopes restore Luttinger's count in incommensurate metals",
+      "authors": [
+        "Po-Shen Hsin"
+      ],
+      "abstract": "A density wave of period $N$ constrains the Fermi volume only modulo $1/N$, so Luttinger's count loses its predictive power as $N$ grows. It regains it along a family of metals whose wavevector varies. Counts at neighboring commensurate wavevectors force integer slopes on the chords of filling minus volume, and below a sharp bound on its rate of change, which grows with the periods, two counts fix those reached by mediants; no spectral gap is needed. At sharp orbit junctions the orbit geometry gives the integer slope. Simulated quantum oscillations and a blind benchmark support the rule.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48422",
+      "title": "Dimer stability and enhanced sensing with varying long-range parameter of XXZ ladders",
+      "authors": [
+        "Paranjoy Chaki",
+        "Sayan Mondal",
+        "Ujjwal Sen",
+        "Debraj Rakshit"
+      ],
+      "abstract": "The stability of spin-singlets, a fundamental resource for quantum information processing, against competing many-body interactions is of considerable interest. Here we investigate how long-range exchange interactions along the legs of a spin-$1/2$ XXZ ladder affect the stability of rung singlets. We employ complementary diagnostics, including the rung-singlet and ferromagnetic order parameters, multipartite entanglement, and fidelity susceptibility, to probe the phase boundary between the rung-dimer and ferromagnetic phases and perform finite-size scaling analysis. We find that with an increase in interaction range, the ferromagnetic phase is preferred in exchange for the rung-dimer phase. Furthermore, the approach of the transition point to the thermodynamic limit reveals a distinct odd-even dichotomy in the number of rungs. In addition to this, we also evaluate the ground-state quantum Fisher information for estimating the anisotropy parameter of the Hamiltonian and demonstrate enhanced sensing at the phase-transition point. Moreover, we find that long-range interaction can enhance the sensitivity of the ground state to the variation of these parameters, resulting in an enhanced sensing in the long-range regime. Thus, our results identify interaction range as a way to control both phase boundaries and the sensing capabilities of quantum spin ladders.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48401",
+      "title": "Universal scaling functions for quantum transport through single-site and double-site charge Kondo circuits",
+      "authors": [
+        "M. N. Kiselev"
+      ],
+      "abstract": "We derive scaling functions for single-site and double-site charge Kondo circuits that describe the universal behaviour of Coulomb oscillations of the linear-response charge, heat and thermoelectric coefficients in the vicinity of the non-Fermi-liquid intermediate-coupling fixed point. The functions are non-perturbative in the width of the Majorana resonance $Γ/T$ and are exact to leading order in the reflection amplitude of the quantum point contacts and for temperatures far below the charging energy. We present a detailed derivation and analysis of the scaling functions for charge Kondo circuits of different types connected by a tunnel barrier. The scaling functions give access to charge and heat transport in the whole range of temperatures below the charging energy. We also derive the charge, heat and mixed noise (shot noise and $ΔT$ noise) of the lead--circuit contact and of the contact between two circuits in terms of a set of new universal noise scaling functions, which for the Fermi-liquid--non-Fermi-liquid contact are closed forms in polygamma functions. As an application we study the Wiedemann--Franz law and show that universal oscillations of the Lorenz ratio, as a function of the gate voltage, take place between the \"magic\" values predicted by the bosonization approach.",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48385",
+      "title": "Large-$N$ Phase Structure of $q$-Deformed Yang--Mills Theory in 2+1 Dimensions",
+      "authors": [
+        "Tomoya Hayata",
+        "Yoshimasa Hidaka",
+        "Hiromasa Watanabe"
+      ],
+      "abstract": "We study a $q$-deformed ${\\rm SU}(N)$ Yang--Mills theory in 2+1 dimensions using the lattice Hamiltonian formalism. The deformation introduces a finite level $k$, which truncates representations and allows the theory to interpolate between a confining regime and a topologically ordered regime. Treating $N$, the Yang--Mills coupling $g$, and $k$ as independent control parameters, we analyze the resulting phase diagram in the large-$N$ limit. In particular, we focus on the scaling behavior governed by the 't Hooft coupling and the ratio $k/N$. A variational mean-field analysis shows that the topologically ordered phase can survive at large $N$ when the cutoff level is scaled appropriately with $N$. This result suggests that quantum-group truncations of non-Abelian gauge theories possess a richer continuum and large-$N$ structure than might be expected from observations at $N = 2$ and $3$. Extending the mean-field perspective beyond the present analysis would further clarify the interplay between confinement and topological order and provide useful benchmarks for future quantum-computational studies of gauge theories.",
+      "categories": [
+        "hep-lat",
+        "cond-mat.str-el",
+        "hep-th"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48341",
+      "title": "Optically-induced Increase of Magnon Coherence Time at Room Temperature",
+      "authors": [
+        "V. Wiechert",
+        "A. Meo",
+        "M. Carpentieri",
+        "G. Finocchio",
+        "N. Sellati",
+        "L. Benfatto",
+        "D. Bossini"
+      ],
+      "abstract": "Quantum technologies are called to revolutionize the processing of digital data. Collective magnetic excitations, namely spin waves or magnons, are promising for quantum information in solid-state platforms, offering scalability and integrability advantages, even at room temperature. The possibility to drive, manipulate and read magnons via light pulses adds potential for high-frequency and ultralow power consumption quantum technologies, compatible with fibre optics data transfer. However, the literature critically shows that the optical stimulus is detrimental for magnon coherence time, due to undesired photoinduced scattering channels between magnons and the environment. This has been a limiting factor for the implementation of magnons in quantum technologies. Here we demonstrate experimentally that laser pulses can extend the coherence time of photoinduced magnons at room temperature in bulk hematite, a rare-earth-free antiferromagnet abundant in nature. The increase of coherence time arises from an optical nonlinear renormalization of the magnon self-energy, which we reproduce quantitatively both via semi-classical macrospin numerical simulations, and via a microscopic many-body diagrammatic approach. Our findings strengthen the possibility of magnons to play a leading role in the quantum technology revolution.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48317",
+      "title": "Chern Numbers from Classical Snapshots",
+      "authors": [
+        "Yu-Hao Wan"
+      ],
+      "abstract": "The Chern number $C$ of a two-dimensional insulator determines its quantized Hall conductance. Here we predict that its magnitude also governs a universal power law hidden in a purely classical probability distribution. Although ordinary density correlations are short-ranged in a gapped Chern insulator, the probability overlap between occupation snapshots differing by a single particle displacement decays algebraically with exponent $1/(|C|+1)$. We obtain this result for free fermions measured in a local basis where only the total particle number is fixed. In our non-Abelian replica field theory, band geometry determines the bare stiffness, while $|C|$ fixes the level of the proposed Wess--Zumino--Witten fixed point and hence the decay exponent. Numerical simulations of Hofstadter bands support this prediction, and bilayers with identical integrated quantum metric but different Chern numbers show sharply different decay. This scaling could be tested using snapshots from quantum gas microscopes.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48238",
+      "title": "Stable long-range multipartite entanglement from a single local pump",
+      "authors": [
+        "Revathy B. S",
+        "Nigel R. Cooper",
+        "Shovan Dutta"
+      ],
+      "abstract": "We show how one can harness a symmetric star-shaped network of qubits with a single incoherent pump at the center to autonomously prepare and stabilize a broad class of long-range multipartite entangled states. This includes rainbow states of Bell pairs, W states, as well as a family of matrix product states with tunable bond dimension, nonlocal string order, and symmetry-protected topology such as the AKLT state. The construction works for any number of legs of the star and sites per leg. The core mechanism uses free-fermion dynamics to encode quantum information nonlocally into a decoherence-free subspace, which survives certain types of fermion interactions. We show how the star geometry allows one to locally simulate this fermionic physics with the help of one or few ancilla qubits that mediate the interactions at the center of the star. By varying the initial state of the ancillas and the number of legs, one can control the steady state. We also discuss a protocol to realize the ancilla-mediated coupling by modulating pairwise interactions, allowing one to prepare the steady states on experimentally accessible timescales.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48229",
+      "title": "Single and Two-Spin Excitations in a Mixed-Spin $1/2$-$1$-$1/2$ Trimer Chain",
+      "authors": [
+        "Prabhakar"
+      ],
+      "abstract": "Recent experimental realizations of fractional excitations in quantum spin trimer systems have stimulated interest in the community to explore excitation spectra extensively. We theoretically investigate the magnetic excitations of a one-dimensional mixed-spin trimer chain composed of spin-$1/2$ and spin-$1$ moments. By systematically studying the single-spin and two-spin dynamical response functions using Lanczos diagonalization, we characterize the resulting excitation branches and their spectral weights, thereby providing insight into the microscopic origin of the observed magnetic excitations. We report the gapped excitation spectrum of the $1/2$-$1$-$1/2$ mixed-spin trimer chain and identify the associated triplon-1, triplon-2, composite triplons, and composite excitations arising from the combination of triplon $\\&$ penton modes. Our results reveal the role of the trimer and coupled-trimer energy level structures in determining the magnetic excitation spectrum and provide a basis for understanding the spectroscopic signatures of mixed-spin trimer systems.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48225",
+      "title": "Emergence of a superconducting $T_c$ plateau in imbalanced trilayer Hubbard model",
+      "authors": [
+        "Xingfu Cai",
+        "Xun Liu",
+        "Mi Jiang"
+      ],
+      "abstract": "In the Bi$_2$Sr$_2$Ca$_2$Cu$_3$O$_{10+δ}$ cuprate, the superconducting (SC) transition temperature $T_c$ forms a plateau extending from optimal doping to the overdoped regime, rather than a generic dome in cuprates. Motivated by this anomaly, we study the imbalanced trilayer Hubbard model at a series of average hole-doping levels using dynamical cluster quantum Monte Carlo calculations, focusing on how $T_c$ depends on the hole distribution between the underdoped inner layer (IL) and the overdoped outer layers (OL). We find a $T_c$ plateau in a wide average hole doping regime $δ_\\mathrm{avg} = 0.1$ to 0.175 and the interplay between the IL and the OL enhances the SC instability dominantly hosted in the IL. Our results not only identify that the hole distribution between the IL and the OL could be a key ingredient for the $T_c$ plateau, but also provide a possible route to realize higher $T_c$ in other multilayer cuprate superconductors via delicate tuning of hole distribution among layers.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48203",
+      "title": "Absence of superconductivity in the half-filled $t$-$J$-$U$ model",
+      "authors": [
+        "Benedikt Fauseweh"
+      ],
+      "abstract": "We prove that the ground states of the $t$-$J$-$U$ model, the Hubbard model with on-site repulsion $U>0$ and an additional antiferromagnetic exchange $J\\ge0$ between neighboring sites, at half filling do not exhibit superconducting off-diagonal long-range order. For every connected bipartite graph with maximum degree at most $Δ$ and for $JΔ\\le4U$, the largest eigenvalue of the two-particle reduced density matrix is $o(V)$ in the number of sites $V$. On the square lattice this excludes the $d$-wave gossamer superconductivity that various theoretical calculations have predicted for the half-filled model, including its coexistence with antiferromagnetism. The proof extends our recent result for the Hubbard model, and we focus on the required changes in the proof technique. The results of this paper have been formally verified in the Lean theorem prover.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.supr-con",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48118",
+      "title": "The paramagnetic Mott transition and distinct local and nonlocal dynamics in Ni$_4$Nb$_2$O$_9$",
+      "authors": [
+        "Rong Mu",
+        "Xiao-Qun Wang",
+        "Hai-Qing Lin",
+        "Gang Li"
+      ],
+      "abstract": "Quantum magnets with multiple magnetic sublattices offer a platform for investigating how local correlations, orbital degeneracy, and frustration combine to shape magnetic order. Ni$_4$Nb$_2$O$_9$ is an $S=1$ compound containing two sublattices of chemically identical Ni$^{2+}$ ions with similar Ni--O coordination environments but different Ni--Ni networks. The compound orders ferrimagnetically below 76~K and exhibits magnetization reversal, with a compensation point near 33~K. We theoretically investigate its high-temperature paramagnetic phase and identify a Mott insulating state associated with the half-filled Ni $e_g$ manifold. We also examine the collective magnetic response to determine how the two sublattices contribute to the tendency toward magnetic order. The two Ni sublattices have nearly identical local self-energies, yet their magnetic susceptibilities exhibit distinct momentum dependences. These results indicate that the different Ni--Ni networks support inequivalent nonlocal magnetic responses despite comparable local electronic correlations. The calculated sublattice-selective magnetic instability favors antiparallel sublattice polarization, consistent with the ferrimagnetic structure observed at low temperature. Ni$_4$Nb$_2$O$_9$, thus, links Mott localization with magnetic compensation and illustrates how distinct collective spin responses can develop in sublattices with the same nominal valence and chemically identical magnetic ions.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mtrl-sci"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47962",
+      "title": "Remote-band geometry and dispersion in the Ginzburg--Landau coherence length of flat-band superconductors",
+      "authors": [
+        "Yasuhiro Tada"
+      ],
+      "abstract": "We study how remote bands modify the Ginzburg--Landau (GL) coherence length of an isolated flat-band superconductor within the ladder approximation. For a spectrally flattened $N$-orbital model, we derive a simple closed relation showing that the full multiband GL coherence length is shorter than its band-projected value despite identical quantum geometry. We then allow distinct dispersive remote bands and obtain the general weak-coupling correction under symmetry conditions. The correction separates into a positive target--remote quantum-metric term and negative contributions from remote-band velocities and relative remote-band geometry, so its sign need not be universal. Calculations for the honeycomb-lattice Li--Wu and square-lattice Kapit--Mueller models illustrate both shortening and lengthening of the GL coherence length. These results clarify the limits of geometric estimates of the coherence length derived from band projection in multiband Gaussian GL theory.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47941",
+      "title": "$\\mathcal{PT}$-symmetric Spin Textured Wigner Crystals",
+      "authors": [
+        "Huu-Thong Le",
+        "Mu-Yang Chen",
+        "Wangqian Miao",
+        "Chaoxing Liu"
+      ],
+      "abstract": "Quantum geometry can reshape Wigner crystallization when time-reversal symmetry is broken. Using Hartree-Fock theory, we study Wigner crystals (WCs) in a time-reversal-symmetric spinful two-dimensional $λ$-jellium model. We find WCs with in-plane spin vortex-antivortex textures and no net magnetization emerging between electron liquids and out-of-plane ferromagnetic WCs. These spin-textured WCs preserve combined inversion and time-reversal, and lower Fock energy by reducing the quantum distance of their Kramers-degenerate bands, governed at small transfer momenta by non-Abelian quantum geometry.",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47865",
+      "title": "Rational design of a candidate cobalt-pnictide superconductor",
+      "authors": [
+        "Yufei Huang",
+        "Zhiping Yin"
+      ],
+      "abstract": "The continued discoveries of unconventional high-temperature superconductivity in cuprates, iron pnictides, and nickelates raise the possibility that this phenomenon is widespread, if not ubiquitous, across transition-metal (TM) materials. This inspires us to rationally design a candidate unconventional superconductor among transition-metal compounds. Here we focus on the cobalt pnictide BaCoAsO, an analogue of the well-studied LaFeAsO system. We perform a global structure search using a particle-swarm algorithm and identify the lowest-enthalpy crystal structure, which features the same TM-As layers characteristic of iron pnictides. The electronic structure is investigated using DFT+DMFT. While the dominant orbital switches to Co 3d_(x^2-y^2 ), the material exhibits Fermi-surface pockets centered at the Brillouin zone center and corners. Spin dynamics are further investigated using DFT+DMFT including the two-particle vertex correction. In the parent compound, we find coexisting ferromagnetic (FM) and antiferromagnetic (AFM) spin fluctuations, whose relative strengths are highly sensitive to the structural parameters, especially the As height. In particular, the low-energy spin excitations are concentrated at the commensurate wave vector (H, K) = (1, 0), a hallmark of most iron-based superconductors. Upon hole doping, the low-energy FM excitations are strongly suppressed and become negligible, whereas the strong commensurate AFM fluctuations are retained. Both the overall dispersion and the low-energy distribution on the HK plane in hole-doped BaCoAsO closely resemble the spin excitations in superconducting K-doped BaFe2As2. These findings highlight the crucial role of pnictogen height and doping in manipulating spin fluctuations in BaCoAsO and suggest that hole-doped BaCoAsO is a promising candidate for unconventional high-temperature superconductivity.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47861",
+      "title": "Competing phases in a quadratic spin-Holstein model",
+      "authors": [
+        "Yi-Fan Qu",
+        "Johannes Knörzer",
+        "Tao Shi",
+        "Eugene Demler"
+      ],
+      "abstract": "Quadratic electron-phonon interactions have recently been shown to substantially influence electronic phenomena, including polaron formation, bipolaron binding, and light-induced superconductivity. Motivated by advances in experimental quantum simulation, we study a quadratic spin-Holstein model that may be realized with one-dimensional chains of trapped ions and that is related through a Jordan-Wigner transformation to spinless fermions with quadratic electron-phonon interaction. Using a variational non-Gaussian state ansatz, we access strongly correlated regimes and map out the ground-state phase diagram at half filling, identifying charge density wave (CDW), phase separation (PS), and bond order wave (BOW) phases. The uniform superconducting branch is metastable both at and away from half filling within the regimes studied. Simulations with open boundary conditions, relevant for experimental implementations, reveal strong edge depletion and bulk states with coexisting CDW and BOW signatures. Our results underscore the computational challenges of simulating such non-linearly interacting systems, particularly at strong coupling where competing orders and correlated phases emerge, and position trapped ions as a promising platform for exploring fermion-boson physics beyond linear interactions.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47851",
+      "title": "Fiber-Optic Platform for Time-Resolved Neutron Scattering from Laser-Pumped Materials",
+      "authors": [
+        "Lazar L. Kish",
+        "Andrei T. Savici",
+        "Tyler K. White",
+        "Vlad N. Sedov",
+        "Andrey A. Podlesnyak",
+        "Matthias D. Frontzek",
+        "Barry L. Winn",
+        "Igor A. Zaliznyak"
+      ],
+      "abstract": "We present a laser-pump neutron-probe experimental platform for time-resolved neutron scattering studies of microscopic structural and magnetic correlations in optically excited materials. The platform combines a cryogenic fiber-optic insert for optical excitation and readout with a pulsed diode-laser system synchronized with event-mode neutron data acquisition. We developed data reduction procedures to follow the evolution of the dynamical structure factor, $S(\\mathbf{Q},E;t)$, where $t$ is the time elapsed since laser excitation. The method is applicable to neutron diffraction and spectroscopy at both pulsed and continuous-beam neutron sources equipped with event-mode data acquisition systems. The fiber-optic insert requires no optical windows in the cryostat and maintains optical alignment during sample rotation over angular ranges of up to $160^\\circ$. We demonstrate the capabilities of the platform by measuring the time evolution of the two-spinon excitation continuum in the quantum spin-chain compound YbAlO$_3$ following resonant optical excitation of Yb$^{3+}$ ions. These measurements allow us to map the time-dependent excitation spectrum and determine the evolution of the effective spin temperature from the detailed-balance relation.",
+      "categories": [
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47669",
+      "title": "Cubanite CuFe$_2$S$_3$: An earth-abundant altermagnet candidate with magnetic order at room temperature",
+      "authors": [
+        "Tomas Rojas",
+        "Ruhi Thorat"
+      ],
+      "abstract": "Altermagnets have no net magnetization in the absence of spin-orbit coupling, yet their electronic bands are split by spin. We show with a symmetry analysis and density functional calculations that the mineral cubanite, CuFe$_2$S$_3$, which consists of abundant elements and is antiferromagnetic at room temperature, is a candidate $d$-wave altermagnet with a band gap. Its Fe atoms form pairs with parallel spins. The up and down pairs are related by a mirror plane and by a glide plane, but not by an inversion or a translation. The splitting is therefore odd in $k_a$ and in $k_b$ and vanishes on the planes $k_a=0$ and $k_b=0$ and on the zone faces normal to $a$ and $b$. One published band path lies entirely on these planes, which explains why its bands were described as spin-degenerate. Along our band path, the splitting reaches 190 meV within 1 eV of the band edges in the measured structure with PBE+$U$. This largest value varies between 128 and 249 meV with the Hubbard $U$; at the k point where it is 190 meV, the HSE06 hybrid functional gives 165 meV. With $U=6$ eV on Fe and 8 eV on Cu, but not with HSE06 at the same atomic positions, two distorted structures of nearly equal energy lie below the undistorted one; without spin-orbit coupling they keep the splitting and its nodal planes. In the measured structure, spin-orbit coupling, calculated with LDA+$U$, changes the largest splitting by less than 10 meV and lifts the degeneracy on the nodal planes through $Γ$, where the spin component along the Néel vector still vanishes. The spins prefer the $a$ axis, and a weak net moment appears along $b$, as found by neutron diffraction, although its calculated size is too large.",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47540",
+      "title": "Gapped boundaries of abelian anyon theories with no Lagrangian subgroup",
+      "authors": [
+        "Jeongwan Haah"
+      ],
+      "abstract": "We observe that, over an algebra of local operators on a two-dimensional lattice, it is possible for a Hamiltonian to realize a topological order without any condensable boson in the bulk such that the system with a spatial boundary is fully gapped. For example, the three-fermion theory can be put on a half-plane using a commuting projector Hamiltonian such that every element of the local operator algebra on the half-plane acts as a scalar within the ground state subspace. This contradicts a conventional correspondence between gapped boundaries and Lagrangian subgroups of the bulk abelian anyon theory. We point out that Levin's lattice-level argument for this correspondence uses the tensor product structure of the local operator algebra, which is broken in our case.",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49155",
+      "title": "Exact Bounds Reveal Temperature Ambiguity in the Linear Response of Ising Ferromagnets",
+      "authors": [
+        "Jue Hou",
+        "Zhe-fei Yu"
+      ],
+      "abstract": "At a fixed exchange coupling, we find that two states of an Ising ferromagnet in different magnetic fields and temperatures can have identical uniform linear response matrices. In particular, for the square lattice, such pair of states exists uniquely for any sufficiently large temperature ratio. In the absence of a closed-form free energy for the Ising ferromagnet in a nonzero magnetic field, we obtain these results using rigorous, convergent closed-form upper and lower bounds on the free energy and its derivatives. Based on this approach, we show that the quadratic responses of matched states can have opposite signs. We trace this contrast to local spin excitations that share the same exchange energy yet carry distinct response weights. The principle could be extended to other lattices.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.49077",
+      "title": "Experimental observation of single-trajectory speed limits",
+      "authors": [
+        "Gabriel Amaro",
+        "Marcel Alentejo",
+        "Pedro B. Melo",
+        "Pedro V. Paraguassú",
+        "Gláuber R. S. Araújo",
+        "Welles A. M. Morgado",
+        "Diney S. Ether"
+      ],
+      "abstract": "Thermodynamic time-information speed limits constrain the evolution of probability distributions and observables, whereas mesoscopic processes unfold one fluctuating trajectory at a time. Here we experimentally estimate temporal stochastic Fisher information along individual trajectories of a periodically driven colloidal particle in an optical trap. From this estimation, we determine stochastic lengths, actions, and single-trajectory speed limits. Although the ensemble bounds are nearly saturated in the analyzed time windows, individual bounds are substantially looser, with broadly distributed tightness. This difference reflects temporal fluctuations of the information speed, which lead to nonuniform accumulation of stochastic length along individual trajectories. Our measurements make trajectory-resolved information geometry experimentally accessible, thus being a tool to quantify the degree of dynamical atypicality of a trajectory.",
+      "categories": [
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48929",
+      "title": "Jump-induced quantum exceptional points in the dissipative Jaynes-Cummings model",
+      "authors": [
+        "Aritra Ghosh",
+        "Adam Miranowicz"
+      ],
+      "abstract": "We study exceptional points (EPs) in the dissipative Jaynes-Cummings model, considering both the effective non-Hermitian Hamiltonian governing the conditional no-jump evolution and the Liouvillian governing the unconditional evolution. In particular, we present a distinct class of cross-sector Liouvillian EPs generated solely due to quantum jumps. Using the Gorini-Kossakowski-Sudarshan-Lindblad description for Markovian dissipation, we show that these points arise when quantum jumps couple degenerate decay modes in adjacent excitation-number sectors. At resonance, we observe a fundamental difference between the two types of Liouvillian EPs: (i) the ones inherited from EPs of the no-jump Hamiltonian mark the transition from overdamped to oscillatory excitation exchange within a given excitation sector; by contrast, (ii) the purely jump-induced cross-sector EPs that we identify occur within the overdamped regime and are not associated with the emergence of oscillations. These cross-sector Liouvillian EPs have no counterpart in the no-jump Hamiltonian dynamics within the participating excitation sectors and require no postselection, therefore giving direct signatures of quantum jumps.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall",
+        "cond-mat.stat-mech",
+        "physics.atom-ph",
+        "physics.optics"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48793",
+      "title": "Domain-wall return in the XXZ chain: A hydrodynamic solution",
+      "authors": [
+        "Charles Jordan",
+        "Alexander G. Abanov"
+      ],
+      "abstract": "We study the imaginary-time evolution of a domain wall in the XXZ spin chain, imposing the same domain-wall configuration at the initial and final times. Our starting point is the conjecture that at large imaginary times the return amplitude is dominated by a hydrodynamic instanton. Using nonlinear hydrodynamics and the Bethe ansatz, we construct this instanton explicitly for $-1<Δ<1$ and obtain the density and current throughout the fluctuating region. We show that the resulting height profile uniquely minimizes the hydrodynamic action and that its boundary reproduces the previously known arctic curve. As the domain wall begins to melt, the density and current approach their free-fermion forms despite the interactions, with a scale set by the radius of curvature of the arctic curve at the melting point. This radius also determines the instanton action, providing a direct connection between the local geometry of the arctic curve and the large-imaginary-time asymptotics of the return probability.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.quant-gas",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48755",
+      "title": "Efficiency cost of maximum-power time allocation in low-dissipation heat engines",
+      "authors": [
+        "Zhuolin Ye",
+        "Xiaojie Sheng",
+        "Yingying Hu",
+        "Zhongmin Liu",
+        "Xian-Ye Wu"
+      ],
+      "abstract": "How much efficiency is lost at fixed power by retaining the contact time ratio that maximizes power? For a low-dissipation Carnot-like engine, we compare proportional lengthening of both contacts with joint optimization of their durations at the same power $0<P<P^*$, where $P^*$ is the maximum power. The joint optimum has a shorter period and a smaller hot time fraction. We derive a sharp bound on the loss as a fraction of the optimal gain over the efficiency $η^*$ at maximum power. For $T_c/T_h=1/2$, proportional lengthening retains more than $98.47\\%$ of this gain at every such power and every positive dissipation ratio. As $P\\to P^*$, the retained fraction and the relative spacing of the two allocations that yield $η^*$ approach a common limit. A rational parameterization of stationary cycles expresses the contact times, power, and efficiency in terms of a single scaled time ratio. An exact identity proves that the optimum is unique and expresses the excess rates of heat input and entropy production as weighted sums of squared deviations in period and allocation at the prescribed power. A quartic approximation with a period correction delivers the prescribed power with an efficiency error of order $(1-P/P^*)^{7/2}$ near maximum power.",
+      "categories": [
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48726",
+      "title": "Logarithmically bounded entanglement in asymmetrically constrained quantum circuits",
+      "authors": [
+        "Maximilian Müllenbach",
+        "Tom Bienaimé",
+        "Shannon Whitlock"
+      ],
+      "abstract": "The operator Schmidt rank of a time-evolution operator bounds the classical cost of simulating any product state, but generically grows exponentially. We prove that it is at most quadratic in system size at all times, for any gate and without disorder, in circuits that update a qubit only if its left neighbor is excited and its right is not. Frozen domain walls leave one mobile kink per segment, so product states stay logarithmically entangled. If a non-diagonal gate has a unit eigenvalue, entangled dark states render the fragmentation quantum, leaving a memory robust to random gate order.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48547",
+      "title": "Intermittency in rainfall: insights from stochastic resetting",
+      "authors": [
+        "Joya GhoshDastider",
+        "D. Pal",
+        "Arnab Pal",
+        "Pankaj Kumar Mishra"
+      ],
+      "abstract": "Rainfall is inherently intermittent, with irregular wet and dry spells accompanied by large fluctuations in intensity. We develop a stochastic resetting framework with a random refractory period to capture this temporal structure. During wet spells, rainfall intensity evolves through geometric Brownian motion, while stochastic termination brings the wet phase to an end and initiates a dry interval of random duration. Rainfall then resumes at a prescribed intensity, setting up a recurrent sequence of stochastic wet and dry episodes. Using renewal theory, we derive the time dependent and stationary statistics of rainfall intensity and establish how the distributions of wet and dry spell durations shape its long time behaviour. We compare theoretical predictions with rainfall records from 700 stations in North-East India during $2001-2020$, obtained from the NASA database. The framework captures key features of the observed intensity distributions and the distinct statistical characteristics of wet and dry spells. Our results highlight how the interplay of multiplicative fluctuations, stochastic resetting, and refractory periods can provide a unified description of rainfall intermittency, with potential relevance to a broader class of naturally intermittent processes.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.ao-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48517",
+      "title": "Magnetic response of weakly coupled near-critical Ising planes",
+      "authors": [
+        "Zhongpu Qiu",
+        "Yuan Jiang",
+        "Jiazhen Liu"
+      ],
+      "abstract": "When weak bonds join nearly critical Ising planes, does the limiting pressure still describe the magnetic response at zero field? We study an infinite stack of square planes approaching criticality from the disordered side. We prove locally uniform convergence of the rescaled pressure in a window of interplane couplings that extends strictly beyond the single-plane susceptibility criterion. Below the upper endpoint, the first two field derivatives converge locally uniformly even as the field passes through zero. The curvature there equals the limit of the rescaled lattice susceptibility. At the endpoint we prove convergence of the derivatives for nonzero fields. The key step is to isolate the contribution of correlations that return to their starting plane. A planar four-spin estimate then allows us to restart the comparison at a positive coupling. We also obtain a cubic pressure coefficient on the ordered side at zero field. The extension to the full three-variable range remains conditional.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48504",
+      "title": "Is the three-dimensional Ising model integrable?",
+      "authors": [
+        "Murray T. Batchelor",
+        "Yuguan Li"
+      ],
+      "abstract": "Recent results on the pressure of the three-dimensional Ising model raise the question of integrability. For the nearest-neighbour simple cubic model we prove that the maximum number of spins in a term of a non-scalar conserved charge grows at least logarithmically with the shorter layer period. The separations are unrestricted. If both layer periods are at least three, every conserved sum of terms involving at most three spins is scalar. We allow finite positive couplings and arbitrary finite real magnetic fields varying across the layer and repeated from layer to layer. These results restrict regular Yang--Baxter and tetrahedron constructions.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph",
+        "nlin.SI"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48459",
+      "title": "Mechanisms of Nonequilibrium Dynamical Phase Transitions in a Continuous-State Game of Life",
+      "authors": [
+        "Zi-Heng Zhu"
+      ],
+      "abstract": "We propose a new approach that makes the Game of Life continuous by replacing the sign function in its Ising-type local-field update with a hyperbolic tangent. This approach introduces a temperature-like control parameter, which allows the nonequilibrium phase transitions of the model to be studied. At fixed parameter values, the system exhibits uniform stationary, uniform oscillatory, active, and sparse localized regimes. At the high-temperature end, we analyze the first two period-doubling instabilities of the uniform trajectory; at the low-temperature end, we identify a weak-field feedback mechanism that destabilizes localized structures upon heating. The thresholds of these localized instabilities lie within the parameter range over which macroscopic activity changes. Under periodic thermal pulses, sparse random initial configurations can evolve toward extinction, ordered growth, or irregular activity. The competition between ordered-growth seeds and interfering clusters yields a Poisson approximation for the ordering probability, predicting a nonmonotonic dependence on the initial live-cell probability.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "nlin.CG"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48453",
+      "title": "Two-Step Thermal Melting of a Vortex Lattice Mediated by Impurity in a Bose-Einstein Condensate",
+      "authors": [
+        "Dipasha Chokeda",
+        "Rahul Pandit",
+        "Mithun Thudiyangal"
+      ],
+      "abstract": "We investigate the temperature-driven, impurity-mediated melting of a two-dimensional vortex lattice in a rotating Bose-Einstein Condensate. Within the framework of the Stochastic Projected Gross-Pitaevskii Equation (SPGPE), we examine the interplay between thermal fluctuations and a random Gaussian impurity landscape in the breakdown of crystalline order. Through ensemble-averaged numerical simulations across the temperature regime of 2 nK to 80 nK, of relevance to recent experiments on cold-atom systems [R. Sharma et al., Physical Review Letters 133, 143401 (2024)], we track the proliferation of topological defects via Delaunay triangulation. Our analysis uncovers a variety of interesting results, such as the geometric distortion of density profiles, associated with the rapid proliferation of topological defects via the unbinding of dislocation pairs, which drive the system into an intermediate hexatic phase, and their subsequent dissociation into isolated disclinations. By T = 80 nK, the ordered Abrikosov lattice has completely collapsed; the transitions follow the two-step Berezinskii-Kosterlitz-Thouless-Halperin-Nelson-Young (BKTHNY) melting, but with finite-size modifications. We demonstrate that our Gaussian impurity landscape significantly accelerates the unbinding of both dislocation pairs and disclinations. We suggest specific means of introducing such an impurity landscape in experiments on cold-atom systems.",
+      "categories": [
+        "cond-mat.quant-gas",
+        "cond-mat.stat-mech",
+        "nlin.PS"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48415",
+      "title": "Conformation and Dynamics of Semiflexible Gaussian Chains with Finite-Range Nonreciprocal Interactions",
+      "authors": [
+        "Wen-de Tian"
+      ],
+      "abstract": "How do nonreciprocal interactions acting over a finite distance along a polymer contour affect the conformation and dynamics of the entire chain? We address this question using a generalized Rouse model for an open semiflexible Gaussian chain. We show that finite-range nonreciprocal interactions can enhance tangent correlations between segments separated by contour distances well beyond the interaction range. The competition between this enhancement and the suppression of short-range tangent correlations determines whether the chain contracts or swells. At fixed driving strength and interaction range, increasing the bending rigidity can induce two successive conformational reversals, from contraction to swelling and back to contraction relative to a passive chain of the same rigidity. Varying the interaction range alone can induce multiple reversals. At intermediate rigidity, increasing the driving strength induces a crossover from contraction to swelling, accompanied by a continuous decrease in the correlation times of both the end-to-end vector and the fluctuations in the radius of gyration. Nonreciprocal coupling to faster internal modes shortens the memory of the dominant conformational fluctuation. The same interactions generate a net propulsive force determined by the relative displacement of the two end regions of the chain. Increasing the interaction range can enhance center-of-mass diffusion even as the mean-square propulsive force decreases, because the force remains correlated for longer.",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.stat-mech",
+        "physics.bio-ph",
+        "physics.chem-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48410",
+      "title": "Imaging two-dimensional magnetic fields by reversing quantum scrambling",
+      "authors": [
+        "Changhao Li",
+        "Eliott Rosenberg",
+        "Ryan Byrne",
+        "Adrian Tan",
+        "William J. Zeng",
+        "Pedram Roushan"
+      ],
+      "abstract": "In quantum sensing, reversing unitary dynamics can retrieve scrambled information and enhance sensitivity, yet spatial imaging in dense arrays faces a competition: longer evolution improves precision while interactions spread local signals across a growing nonlocal region. Here, we implement a global echo on a superconducting qubit grid without suppressing interactions. While a local echo restricts retrieved information to a size-independent bound, our global echo extracts a uniform-field quantum Fisher information that scales quadratically with time and linearly with qubit number, reaching approximately 90% of the non-interacting limit. To illustrate its sensing utility, we reconstruct several magnetic field patterns across a 49-qubit array. Our results demonstrate that controlled time reversal can turn chaotic many-body scrambling into an active protocol for high-resolution spatial sensing.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48207",
+      "title": "Structural and thermodynamic origins of the residual multiparticle entropy minimum in fractional-dimensional hard-sphere fluids",
+      "authors": [
+        "S. Zhou"
+      ],
+      "abstract": "At what dimension does a description based on pairs most severely underestimate the entropy loss of a hard-sphere fluid? We find that even the existence of an interior minimum depends on how pressure is calculated from pair structure. We minimize the residual multiparticle entropy, the excess entropy minus its pair contribution, over packing fraction at each dimension. With a common equation of state, the resulting curves have minima near dimensions 2.35 for an interpolation between hard rods and hard spheres, 2.24 for the Percus-Yevick closure, and 2.18 for the hypernetted-chain closure. When each closure supplies its own contact pressure, both integral-equation curves decrease at every sampled step between two and three dimensions. The interpolation retains its minimum. We prove that the leading dilute contribution in the direct interpolation becomes strictly more negative with dimension. At the finite-density minimum, the excess and pair entropies change at equal rates with dimension. Neighbors beyond two diameters contribute only 5% of the structural integral outside the core but 9% of its dimension derivative. Using the pressure derivative in place of density fluctuations to estimate compressibility shifts the minimum from 2.3538 to 2.3831, reproducing the earlier estimate. Interpreting either dimension geometrically requires independent measurements of the space accessible to neighboring particles. For three-dimensional colloids, free-energy uncertainties limit even the determination of the residual entropy sign.",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48143",
+      "title": "Independent q-party information and the closed-walk structure of genuine multi-entropy in spin models",
+      "authors": [
+        "Norihiro Iizuka"
+      ],
+      "abstract": "In simple spin models, we study what information genuine multi-entropy (GM) captures beyond lower-party measures and which physical processes generate it. First, for every $q\\ge3$, we construct two $q$-qubit states that are locally unitarily equivalent under every proper grouping of the parties, yet are distinguished by both $q$-party multi-entropy and GM at every integer replica index $n\\ge2$. Both states belong to the ground-state multiplet of the ferromagnetic Heisenberg chain and can be arbitrarily close to a product state. Second, for spin systems near a polarized product state with interactions odd under local parity at both endpoints, we show that only closed walks visiting every party can contribute to GM. In the transverse-field Ising model at $n=2$, the Gaussian spin-wave approximation exactly reproduces the contribution to GM from a single traversal of any simple cycle. On a square, the hard-core constraint first violates the Gaussian identity $\\mathrm{GM}_2^{(4)}(1/12)=0$ at sixth order.",
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48126",
+      "title": "Extreme narrow escape with a time-dependent degradation rate",
+      "authors": [
+        "Frederic Paquin-Lefebvre",
+        "David Holcman"
+      ],
+      "abstract": "We study the arrival time of the fastest among $N_0$ independent Brownian particles that reach a narrow absorbing window before being degraded, when the degradation rate $k(t)$ is uniform in space but varies in time. We derive an exact integral representation of the conditional extreme mean first passage time in terms of the escape-time distribution without degradation. For a disk with particles released at the center and $k(t)=Vt^ν$ ($ν>-1$), we obtain explicit asymptotic formulas in terms of $R$, $D$, $\\varepsilon$, $V$, $ν$ and $N_0$. The statistics are controlled by the killing time $t_k=(R^2/4DV)^{1/(ν+2)}$, at which diffusion balances degradation, and by its ratio to the time $R^2/(4D\\log N_0)$ of the fastest particle. We identify three regimes. For weak degradation, the fastest particle arrives long before $t_k$, at time $R^2/(4D\\log N_0)+O((\\log N_0)^{-(ν+3)})$, so that degradation is invisible to it. At intermediate degradation, many particles still succeed, but degradation removes part of the fast trajectories and delays the fastest arrival. When the expected number of successful particles falls below one, conditioning on success selects the rare trajectories that escape before degradation acts. The mean arrival time is then set by $t_k$, becomes independent of $N_0$ and of the window size to leading order, and decreases as $V^{-1/(ν+2)}$. Hence, at fixed initial population, the fastest arrival time is a non-monotonic function of the degradation amplitude, with a maximum where one successful particle is expected. We also compute the mean time of the first killing event, which decays as $N_0^{-1/(ν+1)}$, and the probability that the first event is an escape, which is exponentially small in $(N_0V)^{1/(ν+2)}$. The exact representation agrees with Brownian simulations as well as the asymptotic formulas within a few percent.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math.PR"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48113",
+      "title": "Wall pressure and confinement transitions in Riesz gases",
+      "authors": [
+        "Yu Li",
+        "Qihang Wang"
+      ],
+      "abstract": "We study a harmonically confined Riesz gas in dimension $d\\ge2$ with pair potential $r^{-s}/s$ for $-2<s<d$ ($s\\ne0$) and $-\\log r$ at $s=0$. Wall pressure is defined as the first variation of the minimum energy under local normal perturbations of a flat hard wall, and its integral equals the total normal force. For $s\\le d-2$, the pressure is supported on the wall component of the equilibrium measure. For $d-2<s<d$, the wall carries zero mass, and the pressure density is quadratic in the amplitude of a singular boundary layer whose prefactor converges to the Maxwell coefficient as $s\\downarrow d-2$. When the free equilibrium measure fills a ball ($d-4<s<d$), the leading energy increase at first contact is a sum of independent contributions from normal columns. Advancing the wall by a distance $w$ requires work of order $w^{(d+5)/2}$, and in rescaled tangential coordinates $Y=y/\\sqrt w$ the normalized pressure converges to a probability measure with density proportional to $(1-|Y|^2/2)_+^2$. For $d-5<s<d-4$, the free equilibrium measure is supported on a sphere and the limiting pressure fills a disk. At $s=d-5$, the limiting pressure concentrates on a sphere strictly inside that disk, although the work exponent remains $(d+3)/2$. For $-2<s<d-2$, a maximization along the normal axis determines the threshold for complete confinement to the wall, even when off-axis points are favored at small heights. As the wall approaches this threshold from below, the remaining interior mass concentrates at a single point at positive distance from the wall. In terms of the distance $δ$ to the threshold, the energy deficit relative to complete confinement is of order $δ^2$, $δ^2/\\log(1/δ)$, or $δ^{2+s/2}$ according to whether $s<0$, $s=0$, or $s>0$.",
+      "categories": [
+        "math.OC",
+        "cond-mat.stat-mech",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48080",
+      "title": "Thermally emergent tension in a quartic elastic line and the aging limit on creep measurements: a driven magnetic skyrmion chain",
+      "authors": [
+        "Rodrigo C. Silva",
+        "Ricardo L. Silva"
+      ],
+      "abstract": "We study the effects of quartic elasticity on the thermally activated motion of dipolar skyrmion chains in disordered media. For a purely quartic elastic line, thermal fluctuations generate an effective tension given exactly by ($σ_{\\mathrm{eff}}=[Γ(1/4)/Γ(3/4)]\\sqrt{λ_q k_BT}/a$), in agreement with stochastic simulations. At low driving forces, the chain exhibits aging, with a velocity that decays as ($v\\sim t^{-θ_{\\mathrm{age}}}$). The associated logarithmic growth of activation barriers imposes an observability limit, ($U_0/k_BT\\leq(1-θ_{\\mathrm{age}})\\ln(t/τ_0)$), which prevents direct measurements of the asymptotic creep exponent in the strong-pinning regime studied here. Equilibrium transfer-matrix calculations yield ($ζ=0.67\\pm0.01$) and ($θ=0.34\\pm0.01$), consistent with directed-polymer universality. No distinct quartic scaling regime is observed over the investigated length scales. These equilibrium exponents predict a creep exponent of ($μ=0.26\\pm0.01$) in the weak-collective-pinning regime, despite the nonharmonic microscopic elasticity.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48058",
+      "title": "Quantum Grand-Canonical Optimal Transport",
+      "authors": [
+        "Mihály A. Csirik"
+      ],
+      "abstract": "We study the quantum analogue of the grand-canonical optimal transport problem of Di Marino, Lewin and Nenna, in which the sum of the kinetic and interaction energies is minimized over all quantum states with a given one-particle density $ρ$ and a variable number of particles. We prove that for Coulomb repulsion in $\\mathbb{R}^3$ every bosonic or fermionic minimizer occupies only finitely many particle-number sectors. For spinless fermions, this answers an open question about the grand-canonical universal functional of density functional theory. We use a quantum version of $\\mathbf{c}$-monotonicity to bound the gap between any two occupied sectors of a minimizer and show that the quantum correction to the classical bound has optimal order. Even with two particles on average, a minimizer can have support $\\{1,N\\}$ for arbitrarily large $N$. By transferring one particle between sectors, we extend the finite support result to Riesz interactions $|x|^{-s}$ with $0<s\\leq2$. We also prove that, in each occupied $n$-particle sector of a minimizer, the average interaction of one particle with all the others is bounded by a constant $C$ independent of $n$. In addition, the sum of the interaction energy and the kinetic excess is at most $Cn$. The kinetic excess is the difference between the kinetic energy and the von Weizsäcker energy of the density. For Coulomb repulsion and continuous $ρ$, we derive a local lower bound on the kinetic excess of any minimizer, which is proportional to the expected number of pairs.",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech",
+        "math.PR",
+        "physics.chem-ph",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48053",
+      "title": "Finite-size thermodynamics distinguishes multivalent binding architectures with identical liquid-liquid coexistence curves",
+      "authors": [
+        "Jose M. G. Vilar",
+        "Leonor Saiz"
+      ],
+      "abstract": "We derive exact finite-system partition functions that distinguish two multivalent binding architectures with identical bulk liquid-liquid coexistence curves. In a well-mixed model, homotypic bonds connect distinct molecules of one species, while complementary heterotypic bonds connect molecules of two different species. When the heterotypic association constant is twice the homotypic value, the equimolar mixture and the one-species system share the same leading association free-energy density and mass-action law. With the same free-volume reference, their symmetric coexistence curves coincide. The limiting ratio of the association partition functions factorizes into a site-matching factor and a factor from excluding intramolecular bonds. For eight tetravalent molecules in a constrained two-region model, the full-to-empty probability ratio for the dense region is 1.95 times as large for heterotypic as for homotypic binding. The probability of full occupancy rises from 29.12% to 37.76%. At fixed affinity and endpoint densities, the enhancement of the full-to-empty ratio approaches 1.88 as the molecule count grows. For the same eight molecules, order-one free-energy corrections reduce the relative errors in the predicted affinities at which the two endpoints are equally probable from 11.20% to 0.749% for homotypic binding and from 6.99% to 0.196% for heterotypic binding. These finite-size observables resolve molecular pairing rules that the common bulk coexistence curve leaves undetermined.",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.stat-mech",
+        "physics.chem-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47908",
+      "title": "Logarithmic Corner Corrections in a Two-Dimensional Coulomb Gas",
+      "authors": [
+        "Tingfei Li"
+      ],
+      "abstract": "We study the corner contribution to the log partition function of a planar Coulomb gas of $N$ particles confined to a convex polygon by hard walls, with no external field. At inverse temperature $β=2$, Johansson and Viklund (arXiv:2309.00308) proved that the coefficient of $\\log N$ in the difference of log partition functions between a polygon and a disk of equal logarithmic capacity depends only on the interior corner angles. To study other temperatures, we split the interaction exactly into an interaction between charges projected onto the boundary and a bulk interaction governed by the Dirichlet Green function. Assuming that the two contributions to the corner coefficient can be evaluated separately, we approximate the wall charge fluctuations as Gaussian and describe the bulk response using a local pressure approximation. The resulting approximation gives a screening threshold at $β=4$. For $β<4$, particles in the bulk screen the contribution of the exterior angles, while for $β>4$ the exterior angles also enter the coefficient. The approximation recovers the exact corner law at $β=2$. The formula for $β\\ne 2$ still requires independent analytical verification.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "hep-th",
+        "math-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47897",
+      "title": "Universal law of double descent from a single eigenvalue",
+      "authors": [
+        "Gilhan Kim"
+      ],
+      "abstract": "As a machine-learning model grows, its error on new data can decrease, rise to a peak where the model just fits its training data, and decrease again. Explanations of this double descent differ between models. Here we show that in convex learning it follows from a single eigenvalue, the replicon, which measures the stability of replica symmetry in spin-glass theory. Its inverse amplifies a model's error and its response to replaced data. For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak, and grows again, producing the second descent. The peak is a jamming transition, where the model touches the boundary of replica symmetry breaking. The law holds for supervised learning, with training samples as constraints, and maximum-likelihood learning, with the system's states. It extends beyond convexity to wide fully connected networks trained with small steps. It specifies when the second descent is absent and predicts further peaks for correlated features, where the model again approaches this boundary. From one trained model it predicts the stability of classifiers that read language models and their error at other sample sizes.",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47812",
+      "title": "Open quantum systems with strong symmetries: Multiplicity-space reduction of steady states and spectra",
+      "authors": [
+        "Fei Liu",
+        "Jiahao Zhou",
+        "Jiayin Gu"
+      ],
+      "abstract": "Using group representation theory, we formulate an exact multiplicity-space reduction of the Lindblad dynamics for open quantum systems with strong symmetries, including non-Abelian symmetry groups. The operator space is decomposed into blocks, and the full Liouvillian is reduced to smaller Liouvillians acting on the corresponding multiplicity-space operator blocks for every pair of irreducible representations. This reduction yields the complete steady-state manifold and density matrix, provides the steady-state degeneracy formula, and clarifies when the previously established group-theoretic lower bound on steady-state degeneracy is not saturated: the extra degeneracy arises either from the kernels of the diagonal reduced Liouvillians with dimension larger than one, which produce additional steady states and intra-sector coherences, or from inter-sector zero modes, which produce persistent inter-sector coherences. The same block structure allows the Liouvillian spectrum to be assembled from the reduced Liouvillians, avoiding direct diagonalization of the full Liouvillian. We illustrate the framework with an exactly solvable two-qubit model with a strong $\\mathbb{Z}_2$ symmetry and a fully connected open quantum spin model with non-Abelian permutation symmetry.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47761",
+      "title": "Necessary and sufficient condition for the Markovian Mpemba effect in three-state systems from an induced distance metric",
+      "authors": [
+        "Umashankar Pardhi"
+      ],
+      "abstract": "The Mpemba effect is a counterintuitive phenomenon in which, two systems prepared in equilibrium at different temperatures and quenched to the same bath temperature, the system initially farther from the bath temperature reaches equilibrium first. For continuous-time Markov chains, necessary and sufficient conditions for this effect in three-state systems have recently been obtained by combining the asymptotic behavior criterion of Lu and Raz [PNAS, 2017, 114, 5083-5088] with a geometric analysis on the probability simplex. In this paper, we derive the necessary and sufficient condition for the Markovian Mpemba effect in a three-state system with detailed balance by using a true distance metric, namely the distance induced by the inner product of the weighted Hilbert space in which the transition-rate matrix is Hermitian. Because the eigenvectors of the transition-rate matrix are orthogonal in this space, the squared distance from equilibrium is an exact sum of two exponentials for all times. Using this structure, we show that the distance curves of two initial temperatures cross at most once and give the crossover time in closed form. We further show that the overlap of the initial state with the slowest mode has at most one critical point as a function of temperature, which is always a strict extremum. This gives the necessary and sufficient condition without invoking the Lu--Raz criterion or a separate saddle-point argument. In addition, the condition decides whether the effect is direct or inverse, and it shows that a three-state system can never exhibit both.",
+      "categories": [
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47736",
+      "title": "Aubry--André critical value in the interparticle distance with quasiperiodic long-range interaction",
+      "authors": [
+        "Yun Zou"
+      ],
+      "abstract": "Two identical spinless particles on a one-dimensional lattice with a quasiperiodic long-range interaction separate exactly into center-of-mass and relative coordinates. At fixed total momentum, the relative coordinate---the interparticle distance---obeys an Aubry--André model on a semi-infinite chain with momentum-dependent hopping. Its critical value varies with momentum and is identified from the long-time return probability, sharp at fixed momentum but smooth after averaging; the center-of-mass--relative entanglement entropy decreases smoothly. Above the largest critical value, the relative coordinate is localized, so the interparticle distance remains approximately constant, explaining the constant-distance walk in our earlier numerical work.",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.quant-gas"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47717",
+      "title": "Multimolecular transmission kinetics on hypergraphs: thresholds, effective exponents and dynamical consequences of higher-order incidence",
+      "authors": [
+        "Lucas Díaz Celauro",
+        "Pablo Balenzuela",
+        "Jesús Gómez-Gardeñes",
+        "Marcelo Kuperman"
+      ],
+      "abstract": "Mean-field models of contagion inherit a bilinear incidence from the law of mass action. We study multimolecular incidence, $βS^{p}I^{q}$, when its exponents originate in group interactions on hypergraphs. In the closed SIS model on a 3-uniform hypergraph, the triadic channel produces a saddle-node curve, bistability below the pairwise threshold and a finite critical seed, all in closed form. Fractional exponents are shown to be effective exponents of the number of active transmission motifs; on random hypergraphs they depart from their annealed value only when the infection is correlated with the hyperdegree structure, an effect amplified by a heavy tail, and an effective exponent below one would remove the epidemic threshold while the critical seed varies by orders of magnitude at fixed mean-field rates. With a second variable the same term produces oscillations: a trace identity shows that, in a broad class of compartmental models, they require the elasticity of the incidence to exceed one, and the Hopf locus of the higher-order SIRS model, obtained in closed form, exists only for a rate of immunity loss below $(\\sqrt5-1)/2$ times the recovery rate. Simulations show that the mean-field oscillatory region is only partially realized on sparse random hypergraphs, and that a stable mean-field cycle can be unobservable in a finite population.",
+      "categories": [
+        "nlin.AO",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47701",
+      "title": "Rare-species loss as a boundary-class transition in noisy Lotka-Volterra communities",
+      "authors": [
+        "Ju Kang",
+        "Chengjin Chu"
+      ],
+      "abstract": "Stochasticity and interactions shape the stationary distribution of a high-dimensional ecosystem, yet fluctuation-induced rare-species loss is not captured by linear stability analyses. Here we show that a stochastic generalized Lotka-Volterra community with immigration and abundance-dependent noise admits an exactly solvable stationary species-abundance distribution (SAD) whose low-abundance tail is $P(N)\\propto N^{a-1}$ with $a=2D/σ^{2}$. At $a=1$, i.e.\\ $σ_c=\\sqrt{2D}$, the $N=0$ boundary changes from inaccessible to accessible. This boundary-class (Feller) transition produces an abrupt loss of rare species with order-parameter exponent $β=1$, logarithmically corrected, and is independent of growth rates, carrying capacities and interaction statistics. Simulations of $80$-species communities collapse onto a single curve when $σ$ is scaled by $\\sqrt{2D}$. The distribution reproduces rank-abundance data from plankton, insects and birds and describes the joint SAD-fluctuation statistics of 714 arthropod SADs and 2,202 time series. Our results identify $2D/σ^{2}$ as the single dimensionless number controlling both the SAD and the robustness of biodiversity to stochastic fluctuations.",
+      "categories": [
+        "physics.bio-ph",
+        "cond-mat.stat-mech"
+      ]
+    },
+    {
+      "arxiv_id": "2612.47507",
+      "title": "Collatz survivor histories as a random walk with a wall",
+      "authors": [
+        "Siddharth Sharma"
+      ],
+      "abstract": "The multiplicative-survivor ensemble of the Collatz map is, exactly, the law of a random walk with geometric steps killed at the origin. This identification yields a closed theory of the ensemble. Its survival function obeys an exact one-step flow, which in Hopf--Cole variables is a lattice analogue of Polchinski's equation, and the conditioned history law is an explicit Markov chain. The zero-drift exponential tilt has normalizer $e^{F(1)}$, the pressure of Part~I, and gives $Z_r\\le e^{rF(1)}$ for every $r$. The Sparre Andersen identity gives the sharp asymptotics $Z_r\\simeq r^{-3/2}e^{rF(1)}Φ(\\{rκ\\})$ with an explicit oscillating prefactor, and an explicit harmonic function of the killed walk identifies the critical state as a Bessel-$3$ Doob transform. At the critical state the reduced denominator is given by an exact identity, the translation term of the affine blocks is irrelevant, and the common divisor obeys an exact modular selection rule. Exact computation to horizon $12\\,000$ and an integer sieve to $2^{34}$ confirm each prediction, and a Lean~4 companion formalizes the algebraic components.",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech",
+        "math.DS",
+        "math.NT"
       ]
     }
   ]
