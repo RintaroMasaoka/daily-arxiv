@@ -1,27 +1,27 @@
-- *Typicality of non-integrability in spin systems*
-Wojciech De Roeck, Amirali Hannani, Ravish Mehta
-https://arxiv.org/abs/2612.44921
+- *On Parameterized Families of Critical Lattice Systems*
+Shuhei Ohyama, Akira Furusaki
+https://arxiv.org/abs/2612.46981
 
-- *Generalized Lieb-Schultz-Mattis theorem in one-dimensional aperiodic systems*
-Peiyao Liu, Yixin Ma, Xiao-Qi Sun
-https://arxiv.org/abs/2612.44798
+- *Chiral central charge from modular flow*
+Nikita Sopenko
+https://arxiv.org/abs/2612.46932
 
-- *Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification*
-Xing-Yu Ren, Yu-An Chen, Qing-Rui Wang, Zheng-Cheng Gu
-https://arxiv.org/abs/2612.42487
+- *Crystalline symmetry fractionalization*
+Susmit Walve, Naren Manjunath, Avijit Maity, Vikram Tripathi
+https://arxiv.org/abs/2612.46059
 
-- *Sharp asymptotic bound on the critical temperature of planar Ising ferromagnets*
-Thomas Schürmann
-https://arxiv.org/abs/2612.42708
+- *The string hypothesis for the XXZ chain*
+Yuguan Li, Murray T. Batchelor
+https://arxiv.org/abs/2612.46352
 
-- *Isometric Tensor Networks for Local Two-Dimensional Stabilizer States*
-Kaito Kobayashi, Frank Pollmann
-https://arxiv.org/abs/2612.43703
+- *Fermionic mixed-state entanglement from correlations alone*
+Ali G. Moghaddam, Saeed H. Abedinpour, Teemu Ojanen
+https://arxiv.org/abs/2612.45422
 
-- *Three-density correlations, triplet amplitudes, and the dispersion of the density-wave mode for three-body interactions in fractional quantum Hall fluids*
-Abhijeet Patel, Rakesh K. Dora, Ajit C. Balram
-https://arxiv.org/abs/2612.41892
+- *Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries*
+Kshitij V. Sharma, Vijay B. Shenoy
+https://arxiv.org/abs/2612.46754
 
-- *Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases*
-Kai-Ming Zhang, Li-Xiang Cen, Jianwei Xu
-https://arxiv.org/abs/2612.42138
+- *Page entanglement without ergodicity: exact results for sparse and multifractal random states*
+Giuseppe De Tomasi, Ivan M. Khaymovich
+https://arxiv.org/abs/2612.47155
