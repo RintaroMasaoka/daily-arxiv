@@ -1,27 +1,27 @@
-- *On Parameterized Families of Critical Lattice Systems*
-Shuhei Ohyama, Akira Furusaki
-https://arxiv.org/abs/2612.46981
+- *Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets*
+Yunchao Zhang
+https://arxiv.org/abs/2612.49059
 
-- *Chiral central charge from modular flow*
-Nikita Sopenko
-https://arxiv.org/abs/2612.46932
+- *Higher-Form Fermionic Symmetry-Protected Topological Phases: Lattice Models, Complete Classification, and Stacking Rules*
+Weizhen Jia, Xing-Yu Ren, Hao-Ran Zhang, Shuo Yang, Qing-Rui Wang, Zheng-Cheng Gu
+https://arxiv.org/abs/2612.48683
 
-- *Crystalline symmetry fractionalization*
-Susmit Walve, Naren Manjunath, Avijit Maity, Vikram Tripathi
-https://arxiv.org/abs/2612.46059
+- *Stability from symmetry breaking in critical spin liquids*
+Yunchao Zhang
+https://arxiv.org/abs/2612.49061
 
-- *The string hypothesis for the XXZ chain*
-Yuguan Li, Murray T. Batchelor
-https://arxiv.org/abs/2612.46352
+- *Gapped boundaries of abelian anyon theories with no Lagrangian subgroup*
+Jeongwan Haah
+https://arxiv.org/abs/2612.47540
 
-- *Fermionic mixed-state entanglement from correlations alone*
-Ali G. Moghaddam, Saeed H. Abedinpour, Teemu Ojanen
-https://arxiv.org/abs/2612.45422
+- *When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?*
+Hao Song
+https://arxiv.org/abs/2612.49127
 
-- *Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries*
-Kshitij V. Sharma, Vijay B. Shenoy
-https://arxiv.org/abs/2612.46754
+- *Magnetic Vortex Lines and Their Fractional Endpoints*
+Sven Harder, Adar Sharon
+https://arxiv.org/abs/2612.47300
 
-- *Page entanglement without ergodicity: exact results for sparse and multifractal random states*
-Giuseppe De Tomasi, Ivan M. Khaymovich
-https://arxiv.org/abs/2612.47155
+- *A Lattice Representation of the Laughlin Liquid*
+Carolina Paiva, Raquel Queiroz
+https://arxiv.org/abs/2612.49005
