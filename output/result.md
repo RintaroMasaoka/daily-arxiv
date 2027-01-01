@@ -1,27 +1,27 @@
-- *Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets*
-Yunchao Zhang
-https://arxiv.org/abs/2612.49059
+- *Anomaly Bounds on Central Charge in Quantum Spin Chains*
+Ryohei Kobayashi, Maissam Barkeshli
+https://arxiv.org/abs/2612.49180
 
-- *Higher-Form Fermionic Symmetry-Protected Topological Phases: Lattice Models, Complete Classification, and Stacking Rules*
-Weizhen Jia, Xing-Yu Ren, Hao-Ran Zhang, Shuo Yang, Qing-Rui Wang, Zheng-Cheng Gu
-https://arxiv.org/abs/2612.48683
+- *Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization*
+Yixin Ma, Peiyao Liu, Xiao-Qi Sun
+https://arxiv.org/abs/2612.51031
 
-- *Stability from symmetry breaking in critical spin liquids*
-Yunchao Zhang
-https://arxiv.org/abs/2612.49061
+- *How to Build a Commuting Projector Model*
+Toshinori P. Takama, Andrea Grigoletto, Kantaro Ohmori
+https://arxiv.org/abs/2612.50749
 
-- *Gapped boundaries of abelian anyon theories with no Lagrangian subgroup*
-Jeongwan Haah
-https://arxiv.org/abs/2612.47540
+- *Categorical eigenstate thermalization*
+Kristan Jensen, Sridip Pal, Moshe Rozali
+https://arxiv.org/abs/2612.49182
 
-- *When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?*
-Hao Song
-https://arxiv.org/abs/2612.49127
+- *Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids*
+Ya-Cheng Chang, Ruben Verresen, Ramanjit Sohal
+https://arxiv.org/abs/2612.51077
 
-- *Magnetic Vortex Lines and Their Fractional Endpoints*
-Sven Harder, Adar Sharon
-https://arxiv.org/abs/2612.47300
+- *Deforming exact Kramers-Wannier duality in finite-range spin chains*
+Rintaro Masaoka, Weiguang Cao
+https://arxiv.org/abs/2612.50846
 
-- *A Lattice Representation of the Laughlin Liquid*
-Carolina Paiva, Raquel Queiroz
-https://arxiv.org/abs/2612.49005
+- *Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature*
+Kazuaki Takasan
+https://arxiv.org/abs/2612.51189
